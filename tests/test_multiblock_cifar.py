@@ -291,6 +291,26 @@ class MultiBlockCifarTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'declared training recipe'):
             train_pair(data, directory, pair_spec(data, steps=3, batch_size=2))
 
+    def test_position_pair_matches_masks_updates_and_predictor_compute(self):
+        from jepa_lab.variants.multiblock_pair import pair_spec, train_pair, verify_pair
+
+        data = CifarTrainingData(self.root, self.path)
+        folder = self.root/'position-pair'
+        spec = pair_spec(data, steps=2, batch_size=2, contrast='position')
+        receipt = train_pair(data, folder, spec)
+        self.assertEqual(Fixture.accessed[:4], Fixture.accessed[4:])
+        arms, replay = verify_pair(data, folder, spec)
+        self.assertEqual(receipt, replay)
+        reference, variant = arms.values()
+        settings = variant[1]['settings'].copy()
+        self.assertEqual(settings.pop('position_objective')['kind'], 'cyclic_target_block_margin_v1')
+        self.assertEqual(reference[1]['settings'], settings)
+        self.assertEqual([row['mask_sha256'] for row in reference[2]],
+                         [row['mask_sha256'] for row in variant[2]])
+        self.assertTrue(all(row['predictor_passes'] == 1 for arm in arms.values() for row in arm[2]))
+        self.assertIn('mask_order_sha256', receipt)
+        self.assertEqual(8, len(Fixture.accessed))
+
     def test_grouping_timing_balances_order_and_reads_the_same_training_batches(self):
         from jepa_lab.variants.multiblock_timing import benchmark_grouping
 

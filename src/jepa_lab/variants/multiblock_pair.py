@@ -1,4 +1,4 @@
-"""Train or verify matched CIFAR-10 target layout or predictor grouping."""
+"""Train and verify matched CIFAR-10 layout, grouping or objective arms."""
 
 from dataclasses import asdict
 import json
@@ -19,6 +19,10 @@ GROUPING_ARMS = {
     'separate_2x2': ARMS['four_2x2'],
     'joint_2x2': dict(ARMS['four_2x2'], predictor_grouping='joint'),
 }
+POSITION_ARMS = {
+    'prediction_only': GROUPING_ARMS['joint_2x2'],
+    'position_margin': dict(GROUPING_ARMS['joint_2x2'], position_contrast=True),
+}
 
 
 def _arms(contrast):
@@ -26,7 +30,9 @@ def _arms(contrast):
         return ARMS
     if contrast == 'grouping':
         return GROUPING_ARMS
-    raise ValueError('Choose the layout or grouping contrast')
+    if contrast == 'position':
+        return POSITION_ARMS
+    raise ValueError('Choose the layout, grouping or position contrast')
 
 
 def pair_spec(data, *, steps=32, batch_size=4, seed=29, config=None, contrast='layout'):
@@ -77,10 +83,10 @@ def verify_pair(data, directory, spec):
                    updates_per_arm=spec['steps'], sampled_rows_per_arm=sum(map(len, image_order)),
                    unique_training_rows=len({index for batch in image_order for index in batch}),
                    checkpoint_sha256={name: arm[1]['checkpoint_sha256'] for name, arm in arms.items()})
-    if contrast == 'grouping':
+    if contrast in ('grouping', 'position'):
         mask_order = [row['mask_sha256'] for row in first[2]]
         if mask_order != [row['mask_sha256'] for row in second[2]]:
-            raise ValueError('Predictor grouping arms must share all masks')
+            raise ValueError('Matched grouping or objective arms must share all masks')
         receipt['mask_order_sha256'] = _digest(mask_order)
     return arms, receipt
 
