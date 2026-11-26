@@ -243,6 +243,8 @@ def main():
     parser.add_argument('--seed', type=int, default=29)
     parser.add_argument('--blocks', type=int, default=2)
     parser.add_argument('--predictor-grouping', choices=('separate', 'joint'), default='separate')
+    parser.add_argument('--position-contrast', action='store_true',
+                        help='Add a same-image target-block margin (requires at least two blocks)')
     parser.add_argument('--measure-steps', action='store_true', help='Report phase timings outside the checkpoint')
     parser.add_argument('--target-rows', type=int, default=2)
     parser.add_argument('--target-cols', type=int, default=2)

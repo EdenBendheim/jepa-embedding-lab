@@ -142,3 +142,17 @@ class MultiBlockTrainTests(unittest.TestCase):
         with patch('sys.argv', args+['--resume', str(path)]), contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
             main()
         self.assertEqual(before, path.read_bytes())
+
+    def test_cli_exposes_opt_in_objective_and_requires_it_on_resume(self):
+        checkpoint = self.root/'cli-position.pt'
+        args = ['multi-block', '--steps', '1', '--predictor-grouping', 'joint', '--checkpoint', str(checkpoint)]
+        stdout = io.StringIO()
+        with patch('sys.argv', args+['--position-contrast']), contextlib.redirect_stdout(stdout):
+            main()
+        self.assertEqual('cyclic_target_block_margin_v1',
+                         json.loads(stdout.getvalue())['settings']['position_objective']['kind'])
+        before = checkpoint.read_bytes()
+        with patch('sys.argv', args+['--resume', str(checkpoint)]), \
+                contextlib.redirect_stderr(io.StringIO()), self.assertRaises(SystemExit):
+            main()
+        self.assertEqual(before, checkpoint.read_bytes())
