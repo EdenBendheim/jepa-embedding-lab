@@ -2,7 +2,8 @@
 
 import torch
 
-from ..analysis.color_statistics import FEATURE_NAMES, rgb_statistics
+from ..analysis.color_statistics import FEATURE_NAMES, quadrant_rgb_statistics, rgb_statistics
+from ..analysis.spatial_embeddings import paired_embeddings
 from ..analysis.spatial_evaluation import crossfit_ridge, stratified_folds
 from ..diagnostics import paired_diagnostics
 from ..embeddings import image_embeddings, random_encoder
@@ -10,6 +11,20 @@ from ..feature_geometry import feature_geometry
 from ..selection import validate_pilot
 from .multiblock_pair import verify_pair
 from .multiblock_train import _digest
+
+
+def _score_panel(feature_parts, labels, assignments, comparisons):
+    scores, predictions = {}, {}
+    for name, parts in feature_parts.items():
+        features = torch.cat(parts)
+        predictions[name], score = crossfit_ridge(features, labels, assignments)
+        scores[name] = dict(score=score, geometry=feature_geometry(features))
+    paired = {}
+    for baseline, candidate in comparisons:
+        errors = paired_diagnostics(labels, predictions[baseline], predictions[candidate])
+        errors['limitation'] = 'Descriptive differences on training rows with fixed classifier folds.'
+        paired[f'{candidate}-minus-{baseline}'] = errors
+    return scores, paired
 
 
 def evaluate_pair(data, directory, spec, selection):
@@ -25,23 +40,24 @@ def evaluate_pair(data, directory, spec, selection):
     config = models[reference].config
     models['random'] = random_encoder(config, spec['settings']['seed'])
     feature_parts = {name: [] for name in (*models, 'rgb_statistics')}
+    regional_parts = ({name: [] for name in (*models, 'regional_rgb_statistics')}
+                      if spec.get('contrast') == 'position' else None)
     for start in range(0, len(indices), 16):
         batch = indices[start:start+16]
         images, _ = data.read(batch)
         for name, model in models.items():
-            feature_parts[name].append(image_embeddings(model, images))
+            if regional_parts is None:
+                feature_parts[name].append(image_embeddings(model, images))
+            else:
+                readouts = paired_embeddings(model, images, batch)
+                feature_parts[name].append(readouts['mean'])
+                regional_parts[name].append(readouts['quadrants'])
         feature_parts['rgb_statistics'].append(rgb_statistics(images))
+        if regional_parts is not None:
+            regional_parts['regional_rgb_statistics'].append(quadrant_rgb_statistics(images))
 
-    scores, predictions = {}, {}
-    for name, parts in feature_parts.items():
-        features = torch.cat(parts)
-        predictions[name], score = crossfit_ridge(features, labels, assignments)
-        scores[name] = dict(score=score, geometry=feature_geometry(features))
-    paired = {}
-    for baseline, candidate in ((reference, variant), ('random', reference), ('random', variant)):
-        errors = paired_diagnostics(labels, predictions[baseline], predictions[candidate])
-        errors['limitation'] = 'Descriptive differences on training rows with fixed classifier folds.'
-        paired[f'{candidate}-minus-{baseline}'] = errors
+    comparisons = ((reference, variant), ('random', reference), ('random', variant))
+    scores, paired = _score_panel(feature_parts, labels, assignments, comparisons)
 
     summaries = {}
     for name, (_, _, journal) in arms.items():
@@ -55,7 +71,7 @@ def evaluate_pair(data, directory, spec, selection):
 
     first_journal = arms[reference][2]
     sampled = {index for row in first_journal for index in row['train_indices']}
-    return dict(version=1, kind='matched_multiblock_training_row_diagnostic',
+    report = dict(version=1, kind='matched_multiblock_training_row_diagnostic',
         manifest_sha256=data.manifest['manifest_sha256'], selection_sha256=selection['selection_sha256'],
         code_sha256=_digest(arms[reference][1]['code_sha256']), training=training, arms=summaries,
         scoring_rows=len(indices), scoring_indices_sha256=_digest(indices),
@@ -65,3 +81,12 @@ def evaluate_pair(data, directory, spec, selection):
         partition='train', validation_images_indexed=False, test_images_indexed=False,
         limitation='Exploratory classifier cross-fitting on fixed training rows. A single encoder seed '
                    'and unequal predictor computation limit comparison. Independent confirmation is pending.')
+
+    if regional_parts is not None:
+        regional_scores, regional_paired = _score_panel(
+            regional_parts, labels, assignments, (*comparisons, ('regional_rgb_statistics', variant)))
+        report['regional_readout'] = dict(pooling='ordered_quadrant_mean',
+            scores=regional_scores, paired=regional_paired)
+        report['limitation'] = ('Exploratory classifier cross-fitting on fixed training rows. '
+                                'Matched encoder budgets share predictor geometry; the auxiliary loss adds work.')
+    return report

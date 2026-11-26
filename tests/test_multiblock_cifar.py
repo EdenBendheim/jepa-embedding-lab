@@ -311,6 +311,29 @@ class MultiBlockCifarTests(unittest.TestCase):
         self.assertIn('mask_order_sha256', receipt)
         self.assertEqual(8, len(Fixture.accessed))
 
+    def test_position_scoring_matches_regional_controls_on_one_fitting_pass(self):
+        from jepa_lab.selection import make_pilot
+        from jepa_lab.variants.multiblock_evaluation import evaluate_pair
+        from jepa_lab.variants.multiblock_pair import pair_spec, train_pair
+
+        data = CifarTrainingData(self.root, self.path)
+        spec = pair_spec(data, steps=1, contrast='position')
+        directory = self.root/'position-score'
+        train_pair(data, directory, spec)
+        selection = make_pilot(data.manifest, data.labels, train_per_class=5, validation_per_class=2)
+        Fixture.accessed.clear()
+        report = evaluate_pair(data, directory, spec, selection)
+        self.assertEqual([(True, index) for index in selection['partitions']['train']['indices']], Fixture.accessed)
+        regional = report['regional_readout']
+        self.assertEqual('ordered_quadrant_mean', regional['pooling'])
+        for name, row in regional['scores'].items():
+            width = 24 if name == 'regional_rgb_statistics' else 4 * 32
+            self.assertEqual(10 * width, row['score']['classifier_weight_parameters'])
+            self.assertEqual(50, row['score']['count'])
+        comparison = regional['paired']['position_margin-minus-regional_rgb_statistics']
+        self.assertEqual(comparison['candidate_correct'] - comparison['baseline_correct'],
+                         comparison['recovered'] - comparison['regressed'])
+
     def test_grouping_timing_balances_order_and_reads_the_same_training_batches(self):
         from jepa_lab.variants.multiblock_timing import benchmark_grouping
 
