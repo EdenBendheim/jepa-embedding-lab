@@ -41,3 +41,11 @@ class SpatialReadoutTests(unittest.TestCase):
         self.assertEqual(0, torch.count_nonzero(cells[:, 3:]))
         self.assertTrue(torch.equal(original['mean'], rgb['patch_shuffle']['mean']))
         self.assertFalse(torch.equal(original['quadrants'], rgb['patch_shuffle']['quadrants']))
+
+    def test_shared_regional_control_rejects_incompatible_inputs(self):
+        from jepa_lab.analysis.color_statistics import quadrant_rgb_statistics
+
+        for invalid in (torch.zeros(1, 3, 32, 32), torch.zeros(1, 1, 32, 32, dtype=torch.uint8),
+                        torch.zeros(0, 3, 32, 32, dtype=torch.uint8)):
+            with self.subTest(tensor_shape=invalid.shape), self.assertRaises(ValueError):
+                quadrant_rgb_statistics(invalid)
