@@ -56,6 +56,7 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Run longer matched trajectories and a frozen comparison on unused validation rows.
 - [x] Diagnose color association and patch layout sensitivity on the original fitting panel.
 - [x] Compare position-sensitive quadrant readouts with matched random and regional RGB controls.
+- [x] Pilot a target-block margin against prediction-only training with matched quadrant and RGB controls.
 
 ## Next session
 
@@ -119,6 +120,15 @@ Shuffling either patches or feature-cell order lowers quadrant scores.
 This fitting-panel result does not warrant another validation reservation
 for pooling alone. A future position-aware training contrast can retain
 regional RGB and random controls.
+
+The [November 25 target-block margin pilot](experiments/MULTIBLOCK-POSITION-2026-11-25.md)
+holds joint predictor geometry, initialization, masks and image order fixed.
+It scores 25.60% on the original quadrant fitting folds versus 25.40% for
+prediction only, 25.20% for random and 27.20% for regional RGB. The gain
+amounts to three net recoveries across the repeated panel. Keep held-out
+rows reserved. A future objective needs to show a stronger fitting-panel
+advantage over regional RGB or isolate what the encoder learns beyond
+absolute position before spending a fresh reservation.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

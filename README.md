@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**November 25 target-block position margin** — An optional objective teaches
+predictions to distinguish two teacher blocks within one image. On the original
+500 fitting rows, margin-trained quadrants averaged 25.60%, prediction only
+25.40%, matching random 25.20%, and regional RGB 27.20%. Independent evaluation
+remains open. [Results and replay](experiments/MULTIBLOCK-POSITION-2026-11-25.md).
+
 **November 20 spatial readout audit** — The longer joint encoder improved
 from 23.60% to 25.13% when its context tokens were pooled into four ordered
 quadrants. Random encoder quadrants reached 25.20% and regional RGB reached
@@ -128,6 +134,12 @@ I want to explore the relationship between the input representation, masking geo
 The design reference is [I-JEPA](https://arxiv.org/abs/2301.08243) and its [official implementation](https://github.com/facebookresearch/ijepa). The historical single-target-block sampler and the opt-in tiled multi-block variant are simplified experiments, not reproductions of the official training recipe.
 
 ## Working now
+
+The multi-block trainer accepts `--position-contrast` with at least two
+target blocks. This adds a within-image target-block margin to the existing
+prediction loss and records both terms and the distance gap. Supply the same
+flag when resuming. The frozen loader validates the objective and its journal.
+[Position margin and matched pilot commands](experiments/MULTIBLOCK-POSITION-2026-11-25-PROTOCOL.md).
 
 An opt-in `objective.context_variance` helper penalizes low **between-image**
 variance after visible-token mean pooling. `JEPA.forward(..., return_context=True)`

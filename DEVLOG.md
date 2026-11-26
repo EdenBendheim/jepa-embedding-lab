@@ -1,5 +1,26 @@
 # Development log
 
+## November 25, 2026
+
+- Added a same-image target-block margin to multi-block training. Prediction
+  only remains the default. The CLI, exact resume and frozen encoder loader
+  retain and validate the objective and per-step losses.
+- Ran the predeclared three-seed CIFAR-10 fitting-panel comparison. Both
+  arms used identical initialization, masks, image order and joint predictor
+  geometry for 96 steps. Margin-trained quadrants scored 25.60% against
+  25.40% prediction only, 25.20% random and 27.20% regional RGB.
+- Focused objective, checkpoint, pair and spatial tests passed, as did
+  protocol preflight, mask and synthetic training/resume smokes. The real
+  pilot reproduced exactly from saved encoders with training disabled.
+  The read audit confirmed zero validation or test images were indexed.
+- The 500 fitting rows repeat across seeds, and one to four were sampled
+  during encoder training for each seed. Regional RGB leads. Independent
+  embedding improvement remains open.
+- Interview explanation — “I changed the training objective while matching
+  input order, masks and initialization. The position margin helped by 0.20
+  points on fixed fitting folds, and regional color still did better.”
+  [Results and replay](experiments/MULTIBLOCK-POSITION-2026-11-25.md)
+
 ## November 20, 2026
 
 - Added global and ordered quadrant readouts with matched random and regional
