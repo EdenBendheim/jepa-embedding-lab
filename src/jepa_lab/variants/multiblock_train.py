@@ -112,10 +112,24 @@ def _validate_history(saved, identity, config):
             or not isinstance(saved['history'], list) or len(saved['history']) != saved['step']):
         raise ValueError('Checkpoint variant, model, recipe, runtime, source or journal range differs')
     history = saved['history']
+    objective = identity['settings'].get('position_objective')
+    position_fields = {'prediction_loss', 'position_margin_loss', 'position_distance_gap'}
     for step, row in enumerate(history, 1):
         if (not isinstance(row, dict) or type(row.get('step')) is not int or row['step'] != step
                 or row.get('mask_sha256') != _mask_digest(_masks(config, identity['settings'], step-1))):
             raise ValueError('Checkpoint journal differs from its deterministic mask schedule')
+        present = position_fields.intersection(row)
+        if objective is None:
+            if present:
+                raise ValueError('Checkpoint journal contains undeclared position diagnostics')
+            continue
+        if present != position_fields or any(type(row.get(key)) not in (int, float)
+                or not math.isfinite(row[key]) for key in position_fields | {'loss'}):
+            raise ValueError('Checkpoint journal is missing finite position diagnostics')
+        prediction, margin = row['prediction_loss'], row['position_margin_loss']
+        if min(prediction, margin) < 0 or not math.isclose(
+                row['loss'], prediction + objective['weight'] * margin, rel_tol=1e-6, abs_tol=1e-7):
+            raise ValueError('Checkpoint journal position loss differs from its declared objective')
     json.dumps(history, allow_nan=False)
     return list(history)
 

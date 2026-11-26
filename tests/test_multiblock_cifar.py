@@ -184,7 +184,20 @@ class MultiBlockCifarTests(unittest.TestCase):
         })
         self.assertFalse(model.training)
         self.assertEqual([], Fixture.accessed)
-        state = torch.load(checkpoint, weights_only=True)
+        payload = checkpoint.read_bytes()
+        for change in ('remove_objective', 'remove_diagnostic', 'change_loss'):
+            state = torch.load(io.BytesIO(payload), weights_only=True)
+            if change == 'remove_objective':
+                del state['settings']['position_objective']
+            elif change == 'remove_diagnostic':
+                del state['history'][0]['position_distance_gap']
+            else:
+                state['history'][0]['loss'] += 1.
+            torch.save(state, checkpoint)
+            with self.subTest(change=change), self.assertRaisesRegex(ValueError, 'journal'):
+                load_cifar_encoder(checkpoint, data)
+        self.assertEqual([], Fixture.accessed)
+        state = torch.load(io.BytesIO(payload), weights_only=True)
         state['settings']['position_objective']['margin'] = .2
         torch.save(state, checkpoint)
         with self.assertRaisesRegex(ValueError, 'recipe'):
