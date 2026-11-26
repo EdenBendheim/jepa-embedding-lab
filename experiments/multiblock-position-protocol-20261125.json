@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "contrast": "position",
+  "code_sha256": "d359f7d9385b230ac7507c7f9471b0d04522a80483d0d86c02ab5d89404bd061",
+  "driver_sha256": "a692e99802354b7411d23cbde13fbfc5f7d37aec8760d7d4b9d6ea342c4e15b3",
+  "manifest_file_sha256": "97f4201d5d57ee4fcf58e98e291ad18a54a03f3995571213907e2e8b619893cc",
+  "selection_file_sha256": "a1e87b95e7fee9137c1568d26cd85d7845022b1a77524fd86aa49f68365265bf",
+  "exposure_file_sha256": "7f3211ef85e47bc67a8ebce0cbc0b16214a0c43b39a6043e4c611850ef59ef6d",
+  "runtime": {
+    "torch": "2.8.0",
+    "python": "3.12.14",
+    "cpu_threads": 1
+  },
+  "steps": 96,
+  "batch_size": 4,
+  "seeds": [
+    29,
+    31,
+    37
+  ],
+  "config": {
+    "patch_dim": 48,
+    "embedding_dim": 32
+  },
+  "fitting_rows": 500,
+  "folds": 5,
+  "fold_seed": 29,
+  "ridge_alpha": 0.1,
+  "position_objective": {
+    "kind": "cyclic_target_block_margin_v1",
+    "margin": 0.1,
+    "weight": 0.25
+  }
+}
