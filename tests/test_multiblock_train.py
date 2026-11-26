@@ -50,6 +50,24 @@ class MultiBlockTrainTests(unittest.TestCase):
         self.assertEqual(4, second['completed_step'])
         self.assertTrue(all(len(row['block_losses']) == 2 for row in full['history']))
 
+    def test_position_objective_is_resume_bound_and_disabled_by_default(self):
+        whole, split = self.root/'position-whole.pt', self.root/'position-split.pt'
+        enabled = self.options | dict(predictor_grouping='joint', position_contrast=True)
+        full = train_multiblock(steps=3, checkpoint=whole, **enabled)
+        first = train_multiblock(steps=1, checkpoint=split, **enabled)
+        last = train_multiblock(steps=2, checkpoint=split, resume=split, **enabled)
+        self.assertEqual(full['history'], first['history']+last['history'])
+        self.assert_state_equal(torch.load(whole, weights_only=True), torch.load(split, weights_only=True))
+        for row in full['history']:
+            self.assertAlmostEqual(row['loss'], row['prediction_loss'] + .25 * row['position_margin_loss'], places=6)
+        plain = train_multiblock(steps=1, **self.options)
+        self.assertNotIn('position_objective', plain['settings'])
+        self.assertNotIn('position_margin_loss', plain['history'][0])
+        with self.assertRaisesRegex(ValueError, 'Checkpoint'):
+            train_multiblock(steps=1, resume=split, **(enabled | dict(position_contrast=False)))
+        with self.assertRaisesRegex(ValueError, 'at least two'):
+            train_multiblock(steps=1, **(enabled | dict(blocks=1)))
+
     def test_changed_recipe_runtime_source_or_journal_fails_before_model_allocation(self):
         path = self.root/'model.pt'
         train_multiblock(steps=2, checkpoint=path, **self.options)

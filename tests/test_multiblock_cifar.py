@@ -170,6 +170,26 @@ class MultiBlockCifarTests(unittest.TestCase):
                 load_cifar_encoder(checkpoint, data)
         self.assertEqual([], Fixture.accessed)
 
+    def test_frozen_position_encoder_preserves_objective_provenance(self):
+        from jepa_lab.variants.multiblock_features import load_cifar_encoder
+
+        data = CifarTrainingData(self.root, self.path)
+        checkpoint = self.root/'position.pt'
+        result = train_multiblock(training_data=data, steps=1, checkpoint=checkpoint, position_contrast=True)
+        Fixture.accessed.clear()
+        model, metadata, history = load_cifar_encoder(checkpoint, data)
+        self.assertEqual(history, result['history'])
+        self.assertEqual(metadata['settings']['position_objective'], {
+            'kind': 'cyclic_target_block_margin_v1', 'margin': .1, 'weight': .25,
+        })
+        self.assertFalse(model.training)
+        self.assertEqual([], Fixture.accessed)
+        state = torch.load(checkpoint, weights_only=True)
+        state['settings']['position_objective']['margin'] = .2
+        torch.save(state, checkpoint)
+        with self.assertRaisesRegex(ValueError, 'recipe'):
+            load_cifar_encoder(checkpoint, data)
+
     def test_matched_pair_reuses_completed_arm_after_interruption(self):
         from jepa_lab.variants.multiblock_pair import pair_spec, train_pair, verify_pair
 

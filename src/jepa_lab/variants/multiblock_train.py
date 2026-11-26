@@ -21,6 +21,7 @@ from ..train import embedding_stats, synthetic_batch
 from .cifar_batches import CifarTrainingData
 from .multiblock_masks import multi_block_mask
 from .multiblock_model import multi_block_forward
+from .multiblock_position import POSITION_MARGIN, POSITION_WEIGHT, block_position_terms
 
 
 def _digest(value):
@@ -51,7 +52,7 @@ def _mask_digest(masks):
 
 
 def _recipe(*, batch_size, seed, blocks, target_rows, target_cols, context_fraction,
-            learning_rate, momentum, config, training_data, predictor_grouping='separate'):
+            learning_rate, momentum, config, training_data, predictor_grouping='separate', position_contrast=False):
     if (type(batch_size) is not int or not 1 <= batch_size <= 8 or type(seed) is not int or not 0 <= seed < 2**63
             or type(learning_rate) not in (int, float) or not math.isfinite(learning_rate)
             or not 0 < learning_rate <= .1 or type(momentum) not in (int, float)
@@ -74,6 +75,13 @@ def _recipe(*, batch_size, seed, blocks, target_rows, target_cols, context_fract
         loss='mean SmoothL1 over images, equal-sized blocks, tokens and channels')
     if predictor_grouping != 'separate':
         settings['predictor_grouping'] = predictor_grouping
+    if type(position_contrast) is not bool:
+        raise ValueError('position_contrast must be a boolean')
+    if position_contrast:
+        if type(blocks) is not int or blocks < 2:
+            raise ValueError('Position contrast requires at least two target blocks')
+        settings['position_objective'] = dict(kind='cyclic_target_block_margin_v1',
+                                              margin=POSITION_MARGIN, weight=POSITION_WEIGHT)
     _masks(config, settings, 0)  # Validate the recipe before model allocation or checkpoint writes.
     identity = dict(format_version=1, kind='synthetic_multiblock_v1', config=asdict(config), settings=settings,
         runtime=dict(torch=str(torch.__version__), python=platform.python_version(), cpu_threads=1), code_sha256=_sources())
@@ -122,14 +130,15 @@ def _public_sampler(data, settings, history, saved):
 def train_multiblock(*, steps=10, batch_size=4, seed=29, blocks=2, target_rows=2, target_cols=2,
                      context_fraction=.75, learning_rate=.001, momentum=.99, config=None,
                      checkpoint=None, resume=None, training_data=None, predictor_grouping='separate',
-                     measure_steps=False):
+                     measure_steps=False, position_contrast=False):
     if type(steps) is not int or not 1 <= steps <= 100:
         raise ValueError('Use 1-100 additional multi-block training steps')
     if type(measure_steps) is not bool:
         raise ValueError('measure_steps must be a boolean')
     config, identity = _recipe(batch_size=batch_size, seed=seed, blocks=blocks, target_rows=target_rows,
         target_cols=target_cols, context_fraction=context_fraction, learning_rate=learning_rate,
-        momentum=momentum, config=config, training_data=training_data, predictor_grouping=predictor_grouping)
+        momentum=momentum, config=config, training_data=training_data, predictor_grouping=predictor_grouping,
+        position_contrast=position_contrast)
     settings = identity['settings']
     start, history, saved = 0, [], None
     if checkpoint is not None and Path(checkpoint).exists() and (resume is None or Path(checkpoint).resolve() != Path(resume).resolve()):
@@ -179,7 +188,11 @@ def train_multiblock(*, steps=10, batch_size=4, seed=29, blocks=2, target_rows=2
                 update_start = perf_counter_ns()
             optimizer.zero_grad(set_to_none=True)
             predictions, targets = multi_block_forward(model, patches, masks, predictor_grouping=predictor_grouping)
-            loss = F.smooth_l1_loss(predictions, targets)
+            if position_contrast:
+                terms = block_position_terms(predictions, targets)
+                loss = terms.pop('loss')
+            else:
+                loss = F.smooth_l1_loss(predictions, targets)
             if not torch.isfinite(loss):
                 raise ValueError('Multi-block loss is not finite')
             loss.backward()
@@ -195,6 +208,8 @@ def train_multiblock(*, steps=10, batch_size=4, seed=29, blocks=2, target_rows=2
                 target_tokens_per_image=sum(len(block) for block in masks[0].blocks),
                 predictor_passes=blocks if predictor_grouping == 'separate' else 1,
                 prediction=embedding_stats(predictions), target=embedding_stats(targets))
+            if position_contrast:
+                row.update({name: float(value.detach()) for name, value in terms.items()})
             if training_data is not None:
                 row['train_indices'] = indices
             json.dumps(row, allow_nan=False)
