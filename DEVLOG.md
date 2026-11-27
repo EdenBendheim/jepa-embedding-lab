@@ -1,5 +1,23 @@
 # Development log
 
+## November 26, 2026
+
+- Reopened six verified position-pilot checkpoints and three seed-matched
+  random models. Crossed image and block assignments under shared masks,
+  held patch identity fixed while moving teacher coordinates, and repeated
+  the image controls on mean-RGB and neutral views.
+- The position-margin arm's own-image gap was 0.281 on original images
+  and 0.390 with mean RGB only. Its coordinate gap was 0.000061, versus
+  0.000048 for prediction only. These are descriptive fitting-panel errors.
+- Focused control, mask, state-reopening and inference tests passed. Mask
+  and synthetic training smokes passed. The pinned real-image audit replayed
+  exactly with optimizer updates disabled, indexing 500 fitting and zero
+  validation or test images each time.
+- Interview explanation — “I gave the frozen predictor the same context
+  and changed the teacher's image or positional labels. Matching the image
+  mattered much more, and flat average color still supported a large matching
+  gap.” [Results and replay](experiments/MULTIBLOCK-TEACHER-2026-11-26.md)
+
 ## November 25, 2026
 
 - Added a same-image target-block margin to multi-block training. Prediction

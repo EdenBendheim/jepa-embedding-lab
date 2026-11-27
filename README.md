@@ -2,6 +2,11 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**November 26 frozen teacher audit** — Both trained predictors show a large
+own-image advantage even after flattening each image to its mean RGB. The new
+margin increases sensitivity to changed teacher coordinates slightly on the
+same fitting panel. [Controls, results and replay](experiments/MULTIBLOCK-TEACHER-2026-11-26.md).
+
 **November 25 target-block position margin** — An optional objective teaches
 predictions to distinguish two teacher blocks within one image. On the original
 500 fitting rows, margin-trained quadrants averaged 25.60%, prediction only

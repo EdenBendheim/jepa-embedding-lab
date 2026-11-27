@@ -1,0 +1,472 @@
+{
+  "version": 1,
+  "fitting_rows": 500,
+  "partition": "train",
+  "protocol_sha256": "99445d2d4a96442bbed9e36fffe6868f50309ebe5e1228d04d922d4ddc6afc55",
+  "prior_pilot_sha256": "b2f7c96ecc448c9edffcf1a6553246e2ff4d217ae54131e2e7aca3cca2f444cd",
+  "mask_sha256": "f6ff6f47d7719f4aee2fef93763c371a9679bf942305e96b0379c69d849dbbe4",
+  "validation_images_indexed": false,
+  "test_images_indexed": false,
+  "seed_means": {
+    "29/prediction_only": {
+      "original": {
+        "image_gap": 0.2828754625460008,
+        "block_gap": 0.00025190445597697217,
+        "interaction": -9.673291461585395e-05,
+        "relabel_gap": 0.00010968205613541213,
+        "relabel_interaction": -0.00011152328420474186
+      },
+      "mean_rgb": {
+        "image_gap": 0.3988837779822752,
+        "block_gap": 8.049362935446877e-06,
+        "interaction": 3.4943977257288067e-06
+      },
+      "neutral": {
+        "image_gap": -3.469446951953614e-18,
+        "block_gap": 1.078693232954911e-05,
+        "interaction": 1.9081958235744878e-17
+      }
+    },
+    "29/position_margin": {
+      "original": {
+        "image_gap": 0.2800713552647283,
+        "block_gap": 0.000308643114385318,
+        "interaction": -0.0001203805333164637,
+        "relabel_gap": 0.0001255613594040618,
+        "relabel_interaction": -0.00011533744403060056
+      },
+      "mean_rgb": {
+        "image_gap": 0.3962871995991629,
+        "block_gap": 1.55213356870295e-05,
+        "interaction": 1.2822196116847595e-07
+      },
+      "neutral": {
+        "image_gap": 0.0,
+        "block_gap": 2.2589237795746578e-05,
+        "interaction": 1.734723475976807e-18
+      }
+    },
+    "29/random": {
+      "original": {
+        "image_gap": 0.014758072154617302,
+        "block_gap": -4.3049525690092016e-05,
+        "interaction": 5.058653221459708e-05,
+        "relabel_gap": 8.433287840617365e-05,
+        "relabel_interaction": -2.2275973617202904e-05
+      },
+      "mean_rgb": {
+        "image_gap": 0.012741638028117036,
+        "block_gap": 3.791536596220446e-05,
+        "interaction": 1.0358355132550345e-05
+      },
+      "neutral": {
+        "image_gap": 2.7755575615628914e-17,
+        "block_gap": 6.12277084798829e-05,
+        "interaction": -5.551115123125783e-17
+      }
+    },
+    "31/prediction_only": {
+      "original": {
+        "image_gap": 0.29494604295108534,
+        "block_gap": 0.0015074700929384836,
+        "interaction": -0.0008761805755344819,
+        "relabel_gap": 1.7315796726022348e-05,
+        "relabel_interaction": 6.459955935554651e-05
+      },
+      "mean_rgb": {
+        "image_gap": 0.3954124980711241,
+        "block_gap": 6.220647506412734e-05,
+        "interaction": -1.3428506650139602e-05
+      },
+      "neutral": {
+        "image_gap": -1.734723475976807e-18,
+        "block_gap": 5.0842721963588466e-05,
+        "interaction": 5.204170427930421e-18
+      }
+    },
+    "31/position_margin": {
+      "original": {
+        "image_gap": 0.29451878319262836,
+        "block_gap": 0.0018678034721935147,
+        "interaction": -0.0010732706958460694,
+        "relabel_gap": 3.3124697982833684e-05,
+        "relabel_interaction": 5.896935411747739e-05
+      },
+      "mean_rgb": {
+        "image_gap": 0.39578875757241055,
+        "block_gap": 7.008381307561234e-05,
+        "interaction": -1.5432250081694188e-05
+      },
+      "neutral": {
+        "image_gap": 1.734723475976807e-18,
+        "block_gap": 5.7994749079197556e-05,
+        "interaction": -3.8163916471489756e-17
+      }
+    },
+    "31/random": {
+      "original": {
+        "image_gap": -0.0006938338873897498,
+        "block_gap": 7.773598912672042e-05,
+        "interaction": -6.505630337597101e-05,
+        "relabel_gap": 2.6580772043510725e-05,
+        "relabel_interaction": 1.838435340342781e-05
+      },
+      "mean_rgb": {
+        "image_gap": -0.008707441150730494,
+        "block_gap": 0.00012750942584674463,
+        "interaction": -6.616592283376077e-06
+      },
+      "neutral": {
+        "image_gap": -2.7755575615628914e-17,
+        "block_gap": 0.0001650512801141535,
+        "interaction": -1.6653345369377348e-16
+      }
+    },
+    "37/prediction_only": {
+      "original": {
+        "image_gap": 0.27312090233506603,
+        "block_gap": 0.0004031880021031775,
+        "interaction": -0.000198199794802692,
+        "relabel_gap": 1.8239690086067906e-05,
+        "relabel_interaction": -7.3400454775537916e-06
+      },
+      "mean_rgb": {
+        "image_gap": 0.3817097647497304,
+        "block_gap": 3.391337361785887e-05,
+        "interaction": -1.2130939782670908e-05
+      },
+      "neutral": {
+        "image_gap": 0.0,
+        "block_gap": 2.6678148682346414e-05,
+        "interaction": 0.0
+      }
+    },
+    "37/position_margin": {
+      "original": {
+        "image_gap": 0.267963591159791,
+        "block_gap": 0.0006418281084831362,
+        "interaction": -0.00032441405163917414,
+        "relabel_gap": 2.575812763477847e-05,
+        "relabel_interaction": -9.84952932069072e-06
+      },
+      "mean_rgb": {
+        "image_gap": 0.37778280212429477,
+        "block_gap": 3.991901252697709e-05,
+        "interaction": -1.4901256335254562e-05
+      },
+      "neutral": {
+        "image_gap": 0.0,
+        "block_gap": 3.17520470294666e-05,
+        "interaction": -6.938893903907228e-18
+      }
+    },
+    "37/random": {
+      "original": {
+        "image_gap": -0.0059721905980164025,
+        "block_gap": 5.663934763153189e-05,
+        "interaction": -4.324922895315719e-05,
+        "relabel_gap": -1.6191269142401543e-05,
+        "relabel_interaction": 1.7544552106701916e-05
+      },
+      "mean_rgb": {
+        "image_gap": -0.011021683631040308,
+        "block_gap": 5.62965157433204e-05,
+        "interaction": 6.54191498486445e-06
+      },
+      "neutral": {
+        "image_gap": -2.7755575615628914e-17,
+        "block_gap": 9.532800761127835e-05,
+        "interaction": 2.7755575615628914e-17
+      }
+    }
+  },
+  "arm_means": {
+    "prediction_only": {
+      "original": {
+        "image_gap": 0.28364746927738405,
+        "block_gap": 0.0007208541836728777,
+        "interaction": -0.00039037109498434264,
+        "relabel_gap": 4.8412514315834126e-05,
+        "relabel_interaction": -1.8087923442249715e-05
+      },
+      "mean_rgb": {
+        "image_gap": 0.39200201360104325,
+        "block_gap": 3.472307053914436e-05,
+        "interaction": -7.355016235693901e-06
+      },
+      "neutral": {
+        "image_gap": -1.734723475976807e-18,
+        "block_gap": 2.943593432516133e-05,
+        "interaction": 8.0953762212251e-18
+      }
+    },
+    "position_margin": {
+      "original": {
+        "image_gap": 0.2808512432057159,
+        "block_gap": 0.0009394248983539896,
+        "interaction": -0.0005060217602672357,
+        "relabel_gap": 6.148139500722465e-05,
+        "relabel_interaction": -2.207253974460463e-05
+      },
+      "mean_rgb": {
+        "image_gap": 0.3899529197652894,
+        "block_gap": 4.1841387096539645e-05,
+        "interaction": -1.0068428151926758e-05
+      },
+      "neutral": {
+        "image_gap": 5.782411586589357e-19,
+        "block_gap": 3.7445344634803576e-05,
+        "interaction": -1.4456028966473393e-17
+      }
+    },
+    "random": {
+      "original": {
+        "image_gap": 0.0026973492230703833,
+        "block_gap": 3.0441937022720095e-05,
+        "interaction": -1.923966670484371e-05,
+        "relabel_gap": 3.157412710242761e-05,
+        "relabel_interaction": 4.550977297642274e-06
+      },
+      "mean_rgb": {
+        "image_gap": -0.002329162251217922,
+        "block_gap": 7.390710251742316e-05,
+        "interaction": 3.4278926113462393e-06
+      },
+      "neutral": {
+        "image_gap": -9.25185853854297e-18,
+        "block_gap": 0.00010720233206843825,
+        "interaction": -6.47630097698008e-17
+      }
+    }
+  },
+  "arm_mask_means": {
+    "prediction_only": {
+      "original": [
+        {
+          "image_gap": 0.28563772108882873,
+          "block_gap": 0.0007304178323599512,
+          "interaction": -0.0004307790668859057,
+          "relabel_gap": 0.00010421602908622836,
+          "relabel_interaction": -0.0004607738437771153
+        },
+        {
+          "image_gap": 0.28695488151539367,
+          "block_gap": 0.0006112609656941567,
+          "interaction": -0.0003133001015869219,
+          "relabel_gap": 6.402558781489394e-05,
+          "relabel_interaction": -9.072511371184996e-06
+        },
+        {
+          "image_gap": 0.27580714149690777,
+          "block_gap": 0.0009764150243846645,
+          "interaction": -0.0005163154639335246,
+          "relabel_gap": 1.6798948187323377e-05,
+          "relabel_interaction": -4.032272153275488e-05
+        },
+        {
+          "image_gap": 0.28619013300840607,
+          "block_gap": 0.0005653229122527387,
+          "interaction": -0.0003010897475310183,
+          "relabel_gap": 8.60949217489082e-06,
+          "relabel_interaction": 0.0004378173829120563
+        }
+      ],
+      "mean_rgb": [
+        {
+          "image_gap": 0.3925981173879876,
+          "block_gap": 5.698259102051203e-05,
+          "interaction": -2.1107249206731016e-05
+        },
+        {
+          "image_gap": 0.39301360707507044,
+          "block_gap": 6.455887641416853e-05,
+          "interaction": -1.6334126561021872e-05
+        },
+        {
+          "image_gap": 0.3910980713049378,
+          "block_gap": 3.5060474698385877e-06,
+          "interaction": 5.163074075636986e-06
+        },
+        {
+          "image_gap": 0.3912982586361772,
+          "block_gap": 1.3844767252058307e-05,
+          "interaction": 2.8582367493402983e-06
+        }
+      ],
+      "neutral": [
+        {
+          "image_gap": -2.3129646346357427e-18,
+          "block_gap": 1.838722599262904e-05,
+          "interaction": 2.544261098099317e-17
+        },
+        {
+          "image_gap": 0.0,
+          "block_gap": 7.575152811382241e-05,
+          "interaction": 0.0
+        },
+        {
+          "image_gap": -2.3129646346357427e-18,
+          "block_gap": 2.0863488670870567e-05,
+          "interaction": 2.3129646346357427e-18
+        },
+        {
+          "image_gap": -2.3129646346357427e-18,
+          "block_gap": 2.7414945233233032e-06,
+          "interaction": 4.625929269271485e-18
+        }
+      ]
+    },
+    "position_margin": {
+      "original": [
+        {
+          "image_gap": 0.2824713731681636,
+          "block_gap": 0.0008712476433551664,
+          "interaction": -0.0005029371653637593,
+          "relabel_gap": 8.475166020175766e-05,
+          "relabel_interaction": -0.0004629025499603053
+        },
+        {
+          "image_gap": 0.28418822828851376,
+          "block_gap": 0.000797460316967267,
+          "interaction": -0.0004093329346249082,
+          "relabel_gap": 8.048021754243166e-05,
+          "relabel_interaction": -9.335828841096813e-06
+        },
+        {
+          "image_gap": 0.2733312559875017,
+          "block_gap": 0.0012891189929425996,
+          "interaction": -0.0006895033786026156,
+          "relabel_gap": 5.767651072655089e-05,
+          "relabel_interaction": -5.418750161822102e-05
+        },
+        {
+          "image_gap": 0.2834141153786845,
+          "block_gap": 0.0007998726401509254,
+          "interaction": -0.0004223135624776599,
+          "relabel_gap": 2.30171915581584e-05,
+          "relabel_interaction": 0.0004381357214412046
+        }
+      ],
+      "mean_rgb": [
+        {
+          "image_gap": 0.39058574726045686,
+          "block_gap": 6.738177944060411e-05,
+          "interaction": -2.541052560948882e-05
+        },
+        {
+          "image_gap": 0.3911274378506808,
+          "block_gap": 6.987122606881442e-05,
+          "interaction": -1.8822315940547386e-05
+        },
+        {
+          "image_gap": 0.38884563957630935,
+          "block_gap": 1.2995313380341952e-05,
+          "interaction": 1.489434760669946e-06
+        },
+        {
+          "image_gap": 0.38925285437371066,
+          "block_gap": 1.71172294963981e-05,
+          "interaction": 2.4696941816592286e-06
+        }
+      ],
+      "neutral": [
+        {
+          "image_gap": 0.0,
+          "block_gap": 2.677359492022034e-05,
+          "interaction": -1.61907524424502e-17
+        },
+        {
+          "image_gap": 0.0,
+          "block_gap": 7.997782518230402e-05,
+          "interaction": -2.544261098099317e-17
+        },
+        {
+          "image_gap": 0.0,
+          "block_gap": 3.4420564157526534e-05,
+          "interaction": -1.1564823173178714e-17
+        },
+        {
+          "image_gap": 2.3129646346357427e-18,
+          "block_gap": 8.609394279163416e-06,
+          "interaction": -4.625929269271485e-18
+        }
+      ]
+    },
+    "random": {
+      "original": [
+        {
+          "image_gap": 0.0034614166542758693,
+          "block_gap": 2.9267498467729542e-05,
+          "interaction": -5.5622912986774686e-05,
+          "relabel_gap": -2.85132980361776e-05,
+          "relabel_interaction": -2.6372528982743226e-05
+        },
+        {
+          "image_gap": 0.00313787902798938,
+          "block_gap": -6.237934913944088e-05,
+          "interaction": -3.417842165724198e-05,
+          "relabel_gap": 5.555050950097525e-05,
+          "relabel_interaction": 2.5283139901429347e-05
+        },
+        {
+          "image_gap": 0.000984475758035767,
+          "block_gap": 0.0001444577211090111,
+          "interaction": -7.821891672232795e-05,
+          "relabel_gap": -0.000714223026857567,
+          "relabel_interaction": 2.214837646600613e-05
+        },
+        {
+          "image_gap": 0.003205625451980517,
+          "block_gap": 1.0421877653580639e-05,
+          "interaction": 9.106158454696978e-05,
+          "relabel_gap": 0.0008134823238024799,
+          "relabel_interaction": -2.8550781941231542e-06
+        }
+      ],
+      "mean_rgb": [
+        {
+          "image_gap": -0.0028246673354499854,
+          "block_gap": 4.520486023040782e-05,
+          "interaction": -3.2509845804125824e-05
+        },
+        {
+          "image_gap": -0.0027439711307476466,
+          "block_gap": 0.00012981654885720525,
+          "interaction": 1.5318556147040734e-05
+        },
+        {
+          "image_gap": -0.002323436967042477,
+          "block_gap": 6.418905530825025e-05,
+          "interaction": 1.7589498216101045e-05
+        },
+        {
+          "image_gap": -0.0014245735716315784,
+          "block_gap": 5.641794567382933e-05,
+          "interaction": 1.3313361886369002e-05
+        }
+      ],
+      "neutral": [
+        {
+          "image_gap": 3.700743415417188e-17,
+          "block_gap": 2.6979494833027456e-05,
+          "interaction": -3.700743415417188e-17
+        },
+        {
+          "image_gap": -3.700743415417188e-17,
+          "block_gap": 0.00019168454102036492,
+          "interaction": 0.0
+        },
+        {
+          "image_gap": 0.0,
+          "block_gap": 7.202094392685006e-05,
+          "interaction": -2.590520390792032e-16
+        },
+        {
+          "image_gap": -3.700743415417188e-17,
+          "block_gap": 0.00013812434849351055,
+          "interaction": 3.700743415417188e-17
+        }
+      ]
+    }
+  }
+}
