@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "rows": 500,
+  "models": 9,
+  "batch_size": 20,
+  "mask_seed": 2601,
+  "mask_sha256": "f6ff6f47d7719f4aee2fef93763c371a9679bf942305e96b0379c69d849dbbe4",
+  "experiment_files": {
+    "multiblock_audit_masks.py": "fe0f9aefc0a27d44221cbfbf49103ea069b73eea2c565afcef692803c3d70059",
+    "multiblock_teacher_audit.py": "e524800012d4e8f0d326fc31124cd1d7b70e3c865f2a27e181cbfd798e7aeb0f",
+    "multiblock_teacher_controls.py": "86e35407379b4308357841646d5c477c2325e8133cb249d5d21c572d95ae9f97",
+    "multiblock_teacher_sources.py": "11792686285b44ae53fbed241ec8aed5e920bed44cf7e06a86ad87bb25408734",
+    "multiblock_teacher_views.py": "1db4126c3bd6c79bacfb2ff4d63e0b5b19fec18c67ac23a4aa6d6536e6c94f70",
+    "run_multiblock_teacher_20261126.py": "cf10b070ea71fff6a1df1dd1a8b3dbd750e1769e8bd01d342efe0775b048e079",
+    "run_multiblock_position_20261125.py": "a692e99802354b7411d23cbde13fbfc5f7d37aec8760d7d4b9d6ea342c4e15b3",
+    "multiblock-position-protocol-20261125.json": "47b9b6d42036660a856bade7ee6196794100a243b3e79e865d3e847c0e88480e",
+    "multiblock-position-results-20261125.json": "b2f7c96ecc448c9edffcf1a6553246e2ff4d217ae54131e2e7aca3cca2f444cd"
+  }
+}
