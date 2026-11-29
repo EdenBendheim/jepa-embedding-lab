@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**November 28 color-matched donors** — The margin model’s own-image matching
+gap fell from 0.281 to 0.018 with color-near teacher donors on the fixed
+fitting rows. Prediction-only training had nearly the same remaining gap.
+The scalar report replays without images or inference.
+[Results and replay](experiments/MULTIBLOCK-COLOR-2026-11-28.md).
+
 **November 26 frozen teacher audit** — Both trained predictors show a large
 own-image advantage even after flattening each image to its mean RGB. The new
 margin increases sensitivity to changed teacher coordinates slightly on the

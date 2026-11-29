@@ -1,5 +1,22 @@
 # Development log
 
+## November 28, 2026
+
+- Selected near, random and far teacher donors from the entire fitting panel
+  while preserving target slots. Reused the same donor groups across four
+  masks, three seed pairs, and original and flat RGB views.
+- The margin model’s original-image gap fell from 0.2810 with random donors
+  to 0.0179 with color-near donors. The prediction-only arm’s near gap was
+  0.0179, and the matched random control was −0.0012.
+- Focused donor, loss, panel and cache tests passed, along with mask and
+  synthetic training smokes. The real audit indexed 500 fitting images and
+  the validated scalar cache reproduced the report with zero image reads
+  or model calls. Validation and test stay reserved.
+- Interview explanation — “I matched other images by average RGB and asked
+  whether each frozen prediction still preferred its own teacher target.
+  Matching color made the gap about 94% smaller for both training runs.”
+  [Results and replay](experiments/MULTIBLOCK-COLOR-2026-11-28.md)
+
 ## November 26, 2026
 
 - Reopened six verified position-pilot checkpoints and three seed-matched
