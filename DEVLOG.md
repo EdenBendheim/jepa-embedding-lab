@@ -1,5 +1,24 @@
 # Development log
 
+## November 30, 2026
+
+- Matched donors by global RGB, quadrant RGB means, and quadrant RGB means
+  plus standard deviations. Measured match quality under all three metrics
+  and reused the same donors for original and within-quadrant shuffled images.
+- Quadrant-moment matching lowered its own RMS distance from 0.1122 to
+  0.0677 and raised global mean RMS from 0.0221 to 0.0469. The margin model’s
+  matching gap rose from 0.01794 to 0.02768. Shuffling patches inside quadrants
+  raised the gap another 0.00147.
+- Focused regression tests, protocol preflight, aggregate arithmetic checks,
+  and mask and training smokes passed. The audit read 500 fitting images,
+  and replay reproduced the report with image access and inference disabled.
+  Held-out classification remains open.
+- Interview explanation — “I checked whether regional donor matching still
+  kept overall color close. It improved the regional matches and loosened
+  the global ones. Measuring both distances kept me from attributing the
+  larger gap to spatial structure alone.”
+  [Results and replay](experiments/MULTIBLOCK-REGIONAL-2026-11-30.md)
+
 ## November 28, 2026
 
 - Selected near, random and far teacher donors from the entire fitting panel

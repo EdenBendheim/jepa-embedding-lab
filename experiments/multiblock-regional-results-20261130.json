@@ -1,0 +1,652 @@
+{
+  "identity": {
+    "protocol_sha256": "0524ea11b9bfcab077fb785d0203bc4b423f1e02ce42c3e156755427adfcc4c7",
+    "pilot_sha256": "b2f7c96ecc448c9edffcf1a6553246e2ff4d217ae54131e2e7aca3cca2f444cd",
+    "reference_sha256": "a98dab2158a14db540ecfb964818e1987d75bc6d9ae36a34a31c346713d10621",
+    "rows": 500
+  },
+  "partition": "train",
+  "balance": {
+    "distances": {
+      "global_mean": {
+        "global_mean": {
+          "mean": 0.022091513600894872,
+          "p90": 0.039111437427519956
+        },
+        "quadrant_mean": {
+          "mean": 0.12485743533838399,
+          "p90": 0.20421308263624582
+        },
+        "quadrant_moments": {
+          "mean": 0.11215191064833686,
+          "p90": 0.16581710928674126
+        }
+      },
+      "quadrant_mean": {
+        "global_mean": {
+          "mean": 0.0407866931026612,
+          "p90": 0.06528078620299493
+        },
+        "quadrant_mean": {
+          "mean": 0.068748689202798,
+          "p90": 0.0959094448809294
+        },
+        "quadrant_moments": {
+          "mean": 0.07805967390642192,
+          "p90": 0.11067045800779896
+        }
+      },
+      "quadrant_moments": {
+        "global_mean": {
+          "mean": 0.046946648753634454,
+          "p90": 0.07635635656605555
+        },
+        "quadrant_mean": {
+          "mean": 0.07676597403985781,
+          "p90": 0.10476885336876571
+        },
+        "quadrant_moments": {
+          "mean": 0.06768385936627035,
+          "p90": 0.08966369246760936
+        }
+      }
+    },
+    "overlap": {
+      "global_mean/quadrant_mean": 0.20760000000000003,
+      "global_mean/quadrant_moments": 0.15519999999999998,
+      "quadrant_mean/quadrant_moments": 0.5296000000000001
+    },
+    "reuse": {
+      "global_mean": {
+        "distinct": 495,
+        "most_used": 11
+      },
+      "quadrant_mean": {
+        "distinct": 472,
+        "most_used": 16
+      },
+      "quadrant_moments": {
+        "distinct": 466,
+        "most_used": 19
+      }
+    }
+  },
+  "global_reference_reproduced": true,
+  "seed_scores": {
+    "29/prediction_only": {
+      "original": {
+        "own_mean": 0.124479543680311,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.019220772263225407,
+            "fraction_positive": 0.67
+          },
+          "quadrant_mean": {
+            "mean": 0.01911328342643065,
+            "fraction_positive": 0.718
+          },
+          "quadrant_moments": {
+            "mean": 0.022804933919965603,
+            "fraction_positive": 0.826
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.003584161656740198,
+          "fraction_positive": 0.488
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.12271176707402526,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.020547495099080892,
+            "fraction_positive": 0.688
+          },
+          "quadrant_mean": {
+            "mean": 0.0202958339594135,
+            "fraction_positive": 0.718
+          },
+          "quadrant_moments": {
+            "mean": 0.02378264605445233,
+            "fraction_positive": 0.832
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.0032351509553714378,
+          "fraction_positive": 0.494
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": 0.0013267228358554864,
+          "fraction_positive": 0.582
+        },
+        "quadrant_mean": {
+          "mean": 0.001182550532982847,
+          "fraction_positive": 0.586
+        },
+        "quadrant_moments": {
+          "mean": 0.0009777121344867262,
+          "fraction_positive": 0.55
+        }
+      }
+    },
+    "29/position_margin": {
+      "original": {
+        "own_mean": 0.12452061795693109,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.01899247448988957,
+            "fraction_positive": 0.672
+          },
+          "quadrant_mean": {
+            "mean": 0.018715238000829377,
+            "fraction_positive": 0.718
+          },
+          "quadrant_moments": {
+            "mean": 0.02232816832525594,
+            "fraction_positive": 0.814
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.003335693835366371,
+          "fraction_positive": 0.494
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.12281655223572004,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.02028952858105535,
+            "fraction_positive": 0.684
+          },
+          "quadrant_mean": {
+            "mean": 0.019873839874234803,
+            "fraction_positive": 0.712
+          },
+          "quadrant_moments": {
+            "mean": 0.023280684211528416,
+            "fraction_positive": 0.832
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.002991155630473064,
+          "fraction_positive": 0.492
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": 0.0012970540911657808,
+          "fraction_positive": 0.584
+        },
+        "quadrant_mean": {
+          "mean": 0.0011586018734054274,
+          "fraction_positive": 0.59
+        },
+        "quadrant_moments": {
+          "mean": 0.0009525158862724736,
+          "fraction_positive": 0.55
+        }
+      }
+    },
+    "29/random": {
+      "original": {
+        "own_mean": 0.5429328678742227,
+        "gaps": {
+          "global_mean": {
+            "mean": -0.0017943379301627233,
+            "fraction_positive": 0.476
+          },
+          "quadrant_mean": {
+            "mean": -0.00021129309968609554,
+            "fraction_positive": 0.518
+          },
+          "quadrant_moments": {
+            "mean": -3.1359265403598345e-05,
+            "fraction_positive": 0.534
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.001762978664759125,
+          "fraction_positive": 0.556
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.5423673433140936,
+        "gaps": {
+          "global_mean": {
+            "mean": -0.0012396001739380486,
+            "fraction_positive": 0.478
+          },
+          "quadrant_mean": {
+            "mean": 0.0003659913658122016,
+            "fraction_positive": 0.518
+          },
+          "quadrant_moments": {
+            "mean": 0.000425838177504257,
+            "fraction_positive": 0.55
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.0016654383514423056,
+          "fraction_positive": 0.578
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": 0.0005547377562246748,
+          "fraction_positive": 0.548
+        },
+        "quadrant_mean": {
+          "mean": 0.0005772844654982972,
+          "fraction_positive": 0.538
+        },
+        "quadrant_moments": {
+          "mean": 0.00045719744290785536,
+          "fraction_positive": 0.568
+        }
+      }
+    },
+    "31/prediction_only": {
+      "original": {
+        "own_mean": 0.11324145692498738,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.017341824225639586,
+            "fraction_positive": 0.672
+          },
+          "quadrant_mean": {
+            "mean": 0.02566724278090547,
+            "fraction_positive": 0.746
+          },
+          "quadrant_moments": {
+            "mean": 0.032114218510580515,
+            "fraction_positive": 0.842
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.01477239428494093,
+          "fraction_positive": 0.578
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.1115355585720796,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.019170542491329347,
+            "fraction_positive": 0.68
+          },
+          "quadrant_mean": {
+            "mean": 0.02735982102624135,
+            "fraction_positive": 0.75
+          },
+          "quadrant_moments": {
+            "mean": 0.0337825028145937,
+            "fraction_positive": 0.864
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.014611960323264348,
+          "fraction_positive": 0.57
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": 0.001828718265689763,
+          "fraction_positive": 0.606
+        },
+        "quadrant_mean": {
+          "mean": 0.0016925782453358837,
+          "fraction_positive": 0.594
+        },
+        "quadrant_moments": {
+          "mean": 0.0016682843040131815,
+          "fraction_positive": 0.606
+        }
+      }
+    },
+    "31/position_margin": {
+      "original": {
+        "own_mean": 0.11276344862864031,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.017653744155534435,
+            "fraction_positive": 0.668
+          },
+          "quadrant_mean": {
+            "mean": 0.025901446573032137,
+            "fraction_positive": 0.746
+          },
+          "quadrant_moments": {
+            "mean": 0.03223656600029641,
+            "fraction_positive": 0.844
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.014582821844761978,
+          "fraction_positive": 0.574
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.11111404191430362,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.019446670871582344,
+            "fraction_positive": 0.678
+          },
+          "quadrant_mean": {
+            "mean": 0.027555006238744288,
+            "fraction_positive": 0.756
+          },
+          "quadrant_moments": {
+            "mean": 0.03388804396465437,
+            "fraction_positive": 0.864
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.014441373093072021,
+          "fraction_positive": 0.572
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": 0.0017929267160479117,
+          "fraction_positive": 0.604
+        },
+        "quadrant_mean": {
+          "mean": 0.00165355966571215,
+          "fraction_positive": 0.598
+        },
+        "quadrant_moments": {
+          "mean": 0.0016514779643579565,
+          "fraction_positive": 0.606
+        }
+      }
+    },
+    "31/random": {
+      "original": {
+        "own_mean": 0.6025808250089665,
+        "gaps": {
+          "global_mean": {
+            "mean": -0.0003049934098249335,
+            "fraction_positive": 0.496
+          },
+          "quadrant_mean": {
+            "mean": 0.00046288157532497364,
+            "fraction_positive": 0.484
+          },
+          "quadrant_moments": {
+            "mean": 0.001324464347461917,
+            "fraction_positive": 0.51
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.0016294577572868504,
+          "fraction_positive": 0.524
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.6031188469195695,
+        "gaps": {
+          "global_mean": {
+            "mean": -0.0003250112166737853,
+            "fraction_positive": 0.474
+          },
+          "quadrant_mean": {
+            "mean": 0.00038781563721753033,
+            "fraction_positive": 0.486
+          },
+          "quadrant_moments": {
+            "mean": 0.001237191861766747,
+            "fraction_positive": 0.508
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.0015622030784405324,
+          "fraction_positive": 0.52
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": -2.0017806848851794e-05,
+          "fraction_positive": 0.506
+        },
+        "quadrant_mean": {
+          "mean": -7.506593810744333e-05,
+          "fraction_positive": 0.502
+        },
+        "quadrant_moments": {
+          "mean": -8.727248569516977e-05,
+          "fraction_positive": 0.504
+        }
+      }
+    },
+    "37/prediction_only": {
+      "original": {
+        "own_mean": 0.13910338947069248,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.017176078930353958,
+            "fraction_positive": 0.662
+          },
+          "quadrant_mean": {
+            "mean": 0.023969720770546474,
+            "fraction_positive": 0.724
+          },
+          "quadrant_moments": {
+            "mean": 0.029345179119487953,
+            "fraction_positive": 0.798
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.012169100189133992,
+          "fraction_positive": 0.546
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.13685577505802,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.01886766641686116,
+            "fraction_positive": 0.656
+          },
+          "quadrant_mean": {
+            "mean": 0.02584062808063879,
+            "fraction_positive": 0.732
+          },
+          "quadrant_moments": {
+            "mean": 0.031198353222003105,
+            "fraction_positive": 0.814
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.012330686805141941,
+          "fraction_positive": 0.538
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": 0.0016915874865071996,
+          "fraction_positive": 0.57
+        },
+        "quadrant_mean": {
+          "mean": 0.0018709073100923158,
+          "fraction_positive": 0.61
+        },
+        "quadrant_moments": {
+          "mean": 0.0018531741025151506,
+          "fraction_positive": 0.602
+        }
+      }
+    },
+    "37/position_margin": {
+      "original": {
+        "own_mean": 0.14102247357532274,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.017169330908512994,
+            "fraction_positive": 0.656
+          },
+          "quadrant_mean": {
+            "mean": 0.023474073960706984,
+            "fraction_positive": 0.722
+          },
+          "quadrant_moments": {
+            "mean": 0.028487505637658405,
+            "fraction_positive": 0.796
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.011318174729145414,
+          "fraction_positive": 0.544
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.13895019219806562,
+        "gaps": {
+          "global_mean": {
+            "mean": 0.018830843080008545,
+            "fraction_positive": 0.654
+          },
+          "quadrant_mean": {
+            "mean": 0.025312048144107032,
+            "fraction_positive": 0.722
+          },
+          "quadrant_moments": {
+            "mean": 0.03029589161896206,
+            "fraction_positive": 0.804
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.01146504853895351,
+          "fraction_positive": 0.54
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": 0.001661512171495553,
+          "fraction_positive": 0.574
+        },
+        "quadrant_mean": {
+          "mean": 0.001837974183400053,
+          "fraction_positive": 0.61
+        },
+        "quadrant_moments": {
+          "mean": 0.0018083859813036538,
+          "fraction_positive": 0.606
+        }
+      }
+    },
+    "37/random": {
+      "original": {
+        "own_mean": 0.5640128138161858,
+        "gaps": {
+          "global_mean": {
+            "mean": -0.0015314296875032461,
+            "fraction_positive": 0.478
+          },
+          "quadrant_mean": {
+            "mean": -0.0017676616158410555,
+            "fraction_positive": 0.44
+          },
+          "quadrant_moments": {
+            "mean": -0.0005394963222581348,
+            "fraction_positive": 0.472
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.000991933365245111,
+          "fraction_positive": 0.516
+        }
+      },
+      "quadrant_shuffled": {
+        "own_mean": 0.5639082368368722,
+        "gaps": {
+          "global_mean": {
+            "mean": -0.0016703934114209909,
+            "fraction_positive": 0.466
+          },
+          "quadrant_mean": {
+            "mean": -0.0019429281826185015,
+            "fraction_positive": 0.446
+          },
+          "quadrant_moments": {
+            "mean": -0.0007826558891750458,
+            "fraction_positive": 0.474
+          }
+        },
+        "moments_minus_global": {
+          "mean": 0.0008877375222459452,
+          "fraction_positive": 0.512
+        }
+      },
+      "shuffle_minus_original": {
+        "global_mean": {
+          "mean": -0.00013896372391774504,
+          "fraction_positive": 0.48
+        },
+        "quadrant_mean": {
+          "mean": -0.00017526656677744611,
+          "fraction_positive": 0.482
+        },
+        "quadrant_moments": {
+          "mean": -0.000243159566916911,
+          "fraction_positive": 0.498
+        }
+      }
+    }
+  },
+  "arm_gap_means": {
+    "position_margin": {
+      "original": {
+        "global_mean": 0.017938516517978998,
+        "quadrant_mean": 0.022696919511522834,
+        "quadrant_moments": 0.027684079987736917
+      },
+      "quadrant_shuffled": {
+        "global_mean": 0.01952234751088208,
+        "quadrant_mean": 0.02424696475236204,
+        "quadrant_moments": 0.029154873265048283
+      },
+      "shuffle_minus_original": {
+        "global_mean": 0.0015838309929030818,
+        "quadrant_mean": 0.0015500452408392102,
+        "quadrant_moments": 0.0014707932773113613
+      }
+    },
+    "prediction_only": {
+      "original": {
+        "global_mean": 0.017912891806406317,
+        "quadrant_mean": 0.02291674899262753,
+        "quadrant_moments": 0.028088110516678023
+      },
+      "quadrant_shuffled": {
+        "global_mean": 0.0195285680024238,
+        "quadrant_mean": 0.02449876102209788,
+        "quadrant_moments": 0.02958783403034971
+      },
+      "shuffle_minus_original": {
+        "global_mean": 0.001615676196017483,
+        "quadrant_mean": 0.0015820120294703487,
+        "quadrant_moments": 0.001499723513671686
+      }
+    },
+    "random": {
+      "original": {
+        "global_mean": -0.001210253675830301,
+        "quadrant_mean": -0.0005053577134007258,
+        "quadrant_moments": 0.0002512029199333946
+      },
+      "quadrant_shuffled": {
+        "global_mean": -0.0010783349340109415,
+        "quadrant_mean": -0.00039637372652958985,
+        "quadrant_moments": 0.00029345805003198606
+      },
+      "shuffle_minus_original": {
+        "global_mean": 0.00013191874181935932,
+        "quadrant_mean": 0.00010898398687113591,
+        "quadrant_moments": 4.2255130098591535e-05
+      }
+    }
+  }
+}

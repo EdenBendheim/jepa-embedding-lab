@@ -59,6 +59,7 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Pilot a target-block margin against prediction-only training with matched quadrant and RGB controls.
 - [x] Separate matching-image gaps from teacher coordinate sensitivity on fixed fitting rows.
 - [x] Compare frozen target matching against near, random and far donors in average RGB.
+- [x] Audit regional color donor balance and within-quadrant layout on the same fitting rows.
 
 ## Next session
 
@@ -146,6 +147,13 @@ for both trained arms. Similar gaps across those arms leave an advantage
 from the added margin open. The remaining matching difference can include
 contrast, region-specific color or other image structure. A future audit
 can match regional RGB as well and keep the same fitting rows.
+
+The [November 30 regional audit](experiments/MULTIBLOCK-REGIONAL-2026-11-30.md)
+reproduces the global condition and shows that quadrant matching roughly
+doubles whole-image color distance. The two trained models show similar small
+changes after shuffling patches within quadrants. An audit with the same
+whole-image color tolerance for each donor set would test the remaining
+regional difference on common support. Validation and test remain reserved.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**November 30 regional color controls** — Quadrant matching tightened
+regional RGB distances while loosening whole-image matches. The trained
+models’ matching gaps rose under that tradeoff. Within-quadrant shuffles
+preserved RGB statistics and changed the gaps slightly.
+[Results and replay](experiments/MULTIBLOCK-REGIONAL-2026-11-30.md).
+
 **November 28 color-matched donors** — The margin model’s own-image matching
 gap fell from 0.281 to 0.018 with color-near teacher donors on the fixed
 fitting rows. Prediction-only training had nearly the same remaining gap.
