@@ -1,0 +1,21 @@
+{
+  "rows": 500,
+  "batch_size": 20,
+  "mask_seed": 2601,
+  "mask_sha256": "f6ff6f47d7719f4aee2fef93763c371a9679bf942305e96b0379c69d849dbbe4",
+  "donor_count": 5,
+  "version": 1,
+  "shuffle_seed": 3002,
+  "prior_protocol_sha256": "5efa9bbe7f2cae746dc713a82d9e38b75edaff5d11663dab520197746b53c094",
+  "experiment_files": {
+    "multiblock_regional_colors.py": "a7683b64a37073a24a46b14a91faaf0e18a5d12bec055daa3156a7aec69fe49f",
+    "multiblock_regional_matching.py": "ab8fdbc6506cd97f7c62fc4375b38a78dcc13b14dd031e509e0aba7e22ad2c91",
+    "multiblock_quadrant_shuffle.py": "2fa4b0f26ce91f6eb7622f5167771fdb1d34a1f1389aac2620a181b50fae0def",
+    "multiblock_regional_panel.py": "f1b88c4d482c358c6af4c44738abfae6f8ced3cc8ef20915e2114e30dcca62fc",
+    "multiblock_donor_balance.py": "cb260d75fb516f4d6565d6a41b5a5106e821bb707c5f0003d722706699f719e0",
+    "multiblock_regional_summary.py": "2c72c61086ba6e94c918cda03874b9fb5e757c611d474d4a232d24b5bd362edf",
+    "multiblock_regional_reference.py": "e6d1fe7b31e94c700a49fd056b3ed5cc9dfc5bc2687a2dde6fe22f7cd7626d85",
+    "run_multiblock_regional_20261130.py": "3946d70bf62215176d624ae6489f10000e6655b6d8466fd27b63b081cd47c31d",
+    "multiblock-color-results-20261128.json": "a98dab2158a14db540ecfb964818e1987d75bc6d9ae36a34a31c346713d10621"
+  }
+}
