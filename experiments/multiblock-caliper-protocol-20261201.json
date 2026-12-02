@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "prior_protocol_sha256": "0524ea11b9bfcab077fb785d0203bc4b423f1e02ce42c3e156755427adfcc4c7",
+  "global_cap": 0.05,
+  "global_bin_width": 0.01,
+  "tight_radius": 0.0025,
+  "views": [
+    "original",
+    "quadrant_shuffled",
+    "mean_rgb"
+  ],
+  "experiment_files": {
+    "multiblock_caliper_balance.py": "42b47b84e4d99dd62d6cdbba32d839e05b09ea3d3a570e065c5c544b59bc3217",
+    "multiblock_caliper_class.py": "4b41a38baf780b900773a366c19496ac1d81728b8f92dad37a492ea6b3126625",
+    "multiblock_caliper_errors.py": "4b8b7e9a1e272a81fe27ab7cef0114ec4cb879f425470bb7925af5fa73c903a8",
+    "multiblock_caliper_matching.py": "e27b646f145355bb75f94515f255f49a394c93bbef202a3c2daa2cd54f315900",
+    "multiblock_caliper_panel.py": "3e666922293c0844679e7c838572918689b372ffb69f1d1ef71343175bef4a00",
+    "multiblock_caliper_sensitivity.py": "98519397939bc586dfac1e0df5df448fd549692e73c8cb2af8a4b161f6b4d76a",
+    "multiblock_caliper_summary.py": "0872e81e5e379c799d6ab2afdc0aab9e3378b2b2f00edec13eb77da6606867dd",
+    "run_multiblock_caliper_20261201.py": "382e2b9d00976afc347df9ba64ecc239974f6033c1818faff5485ada0d5ff1e3"
+  }
+}
