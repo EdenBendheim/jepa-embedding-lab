@@ -60,6 +60,7 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Separate matching-image gaps from teacher coordinate sensitivity on fixed fitting rows.
 - [x] Compare frozen target matching against near, random and far donors in average RGB.
 - [x] Audit regional color donor balance and within-quadrant layout on the same fitting rows.
+- [x] Match regional donor pairs on common whole-image RGB support and score flat-color controls.
 
 ## Next session
 
@@ -154,6 +155,15 @@ doubles whole-image color distance. The two trained models show similar small
 changes after shuffling patches within quadrants. An audit with the same
 whole-image color tolerance for each donor set would test the remaining
 regional difference on common support. Validation and test remain reserved.
+
+The [December 1 paired audit](experiments/MULTIBLOCK-CALIPER-2026-12-01.md)
+keeps donor distances in the same global RGB bins and finds similar
+regional sensitivity in both trained arms on 415 fitting anchors. The
+far-minus-near gap persists after within-quadrant shuffling and shrinks
+when the images are reduced to mean RGB. A next fitting-only diagnostic
+could compare individual channel offsets more tightly or perturb the
+teacher and predictor inputs separately. Downstream benefit remains an
+independent evaluation question.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

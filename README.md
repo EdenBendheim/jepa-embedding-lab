@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 1 paired color audit** — On 415 fitting images with common
+whole-image RGB support, regional-far donors raised trained prediction
+error by about 0.042 Smooth L1 over regional-near donors. The gap was about
+0.0013 for flat mean-RGB inputs and similar across the two trained arms.
+[Results and replay](experiments/MULTIBLOCK-CALIPER-2026-12-01.md).
+
 **November 30 regional color controls** — Quadrant matching tightened
 regional RGB distances while loosening whole-image matches. The trained
 models’ matching gaps rose under that tradeoff. Within-quadrant shuffles

@@ -1,5 +1,24 @@
 # Development log
 
+## December 1, 2026
+
+- Declared five distinct regional near/far pairs within shared global RGB
+  bins. The audit retained 415 of 500 fitting anchors and scored fixed
+  coordinates on original, shuffled, and flat mean-RGB inputs.
+- The trained far-minus-near gap was about 0.042 on original images
+  and 0.0013 on flat inputs. The tighter radius, same-donor-class, and
+  class-balanced checks showed similar original-image contrasts for
+  both trained arms.
+- Verified six frozen checkpoints, three matching random models, and
+  exact fitting-image order. Replay reproduced the aggregate without
+  opening images or checkpoints. Independent arithmetic verified all 27
+  model/view contrasts and both pair filters.
+- Interview explanation — “I matched whole-image color first, then asked
+  whether trained predictions distinguished teachers whose regional color
+  differed. The effect survived shuffling inside regions and nearly
+  vanished when only average color remained.”
+  [Results and replay](experiments/MULTIBLOCK-CALIPER-2026-12-01.md)
+
 ## November 30, 2026
 
 - Matched donors by global RGB, quadrant RGB means, and quadrant RGB means
