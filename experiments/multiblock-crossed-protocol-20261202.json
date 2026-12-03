@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "cells": [
+    "original/original",
+    "original/mean_rgb",
+    "mean_rgb/original",
+    "mean_rgb/mean_rgb"
+  ],
+  "paired_protocol_sha256": "cf6386ce2c7a29ab9d22f05ab8ab2d6f8790435b5260bcee30298a71b2f3f6ca",
+  "paired_report_sha256": "aad230f064adb0bd8a8d680caadc275c30cfa625dcbe82878391507290e8a26c",
+  "experiment_files": {
+    "multiblock_crossed_color.py": "06099607e1366faad980936c0a1ecf3a03f5505f52a955995fc762b58b74d024",
+    "run_multiblock_crossed_20261202.py": "a07fa16698480fb638c11074dd8099d411d0b4793da77f4bdaaf297235176f01"
+  },
+  "matching_sha256": {
+    "support": "beb25cea9ba39052c4bd1ddb8d2ce6f47860d3bfe684250b7057f6518b212f91",
+    "offsets": "313c442ab56c06bfd9d604add4f049c9b465436ccd44406231fb9bed704f4672"
+  },
+  "diagonal_sha256": {
+    "29/prediction_only/original": "48a589ec15783d54485dfe7cbe166a15c460ad507bd69532d1b9504ab7541db4",
+    "29/prediction_only/mean_rgb": "9a77515a79f2e3b257705e3b62b551e81e5fe2986bc14bb4c1a659b1f333d935",
+    "29/position_margin/original": "eb130ce020c69c316b451d63a1ec9361478a4b178f50978f16db4047655e0f33",
+    "29/position_margin/mean_rgb": "44b892f9b74514e74951a3be9c32824dd9d1a1a96f39b8ee71d91b4535b07ae0",
+    "29/random/original": "efc423488748bcc47f636611976f5e5dc03df24b5907927a8317e3fa50504992",
+    "29/random/mean_rgb": "ad5d4f1fb4c2f8820fce4a2006cfcb47881cd6e3e9961ddb47db1a26d4115f21",
+    "31/prediction_only/original": "602db2ed80672b72501381c2b708b975d1274a19f97cb42e39c281a6e93778db",
+    "31/prediction_only/mean_rgb": "56b0ccc4ab3cf5c29b4e5213258158d1c050c51e4a18481dfb12048c2c70216f",
+    "31/position_margin/original": "daecdd185679ed594aba1806ca30e0c625b333e3b7cdfbe24d37def1f40aa466",
+    "31/position_margin/mean_rgb": "624fa61d444c73d63030e89c8ca4e1c96e2776ec876e2780f9f337c2b37d126b",
+    "31/random/original": "d79eb0f0408fafe5a60b66796f6dd2952145b97021c50d383d5c199c8af8174f",
+    "31/random/mean_rgb": "bca9921afa3dac9e8d20e7aca05a4e1d825c2731625c83860759eb642de55b0f",
+    "37/prediction_only/original": "a920aeb8308c106afd41e78c021bcfed1b2b95090f24946d1acff9c56120188d",
+    "37/prediction_only/mean_rgb": "457f7c8cc0613a207ec089db7505518051eb6563b56413ce9ba4294e053acb9e",
+    "37/position_margin/original": "65180351f12ada8a9393a9312c481a05ff2b438cbe6163d3e45f8d385e377f52",
+    "37/position_margin/mean_rgb": "88d5f880477e71cf4e9e45c4b5ecd929b1e6bae15213bf046293e28c72edc915",
+    "37/random/original": "564c0af492f44330ad6aa4ca4aec79d1884ce7f6dda82eeba2f50c2e59032215",
+    "37/random/mean_rgb": "115bd5adb12320d5bac3b2f3ca236590377474819388d6c27b69992b87ee4420"
+  }
+}
