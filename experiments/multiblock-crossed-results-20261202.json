@@ -1,0 +1,830 @@
+{
+  "identity": {
+    "protocol_sha256": "0320e28045658bdca78c0952d8179c7e1646ccc702c386ef2ba6702dd06927e1",
+    "pilot_sha256": "b2f7c96ecc448c9edffcf1a6553246e2ff4d217ae54131e2e7aca3cca2f444cd",
+    "rows": 500
+  },
+  "partition": "train",
+  "supported_rows": 415,
+  "pairs": 2075,
+  "diagonals_reproduced": true,
+  "seed_scores": {
+    "29/prediction_only": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.1327455273761797,
+          "near_minus_own": {
+            "mean": 0.005291228851971824,
+            "fraction_positive": 0.619277108433735
+          },
+          "far_minus_own": {
+            "mean": 0.048233206427864356,
+            "fraction_positive": 0.7662650602409639
+          },
+          "far_minus_near": {
+            "mean": 0.04294197757589252,
+            "fraction_positive": 0.8168674698795181
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.1034897446238474,
+          "near_minus_own": {
+            "mean": 0.006023299963036644,
+            "fraction_positive": 0.708433734939759
+          },
+          "far_minus_own": {
+            "mean": 0.006942955596637138,
+            "fraction_positive": 0.7421686746987952
+          },
+          "far_minus_near": {
+            "mean": 0.0009196556336004955,
+            "fraction_positive": 0.5542168674698795
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.15917671909446449,
+          "near_minus_own": {
+            "mean": -0.007093803954607491,
+            "fraction_positive": 0.5132530120481927
+          },
+          "far_minus_own": {
+            "mean": 0.041776665513454464,
+            "fraction_positive": 0.7060240963855422
+          },
+          "far_minus_near": {
+            "mean": 0.04887046946806196,
+            "fraction_positive": 0.7879518072289157
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.04271633350694975,
+          "near_minus_own": {
+            "mean": 0.011305183115232771,
+            "fraction_positive": 0.9493975903614458
+          },
+          "far_minus_own": {
+            "mean": 0.012961248545879262,
+            "fraction_positive": 0.9397590361445783
+          },
+          "far_minus_near": {
+            "mean": 0.0016560654306464896,
+            "fraction_positive": 0.5325301204819277
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.005928491892169427,
+          "fraction_positive": 0.3927710843373494
+        },
+        "predictor_at_flat_teacher": {
+          "mean": -0.0007364097970459941,
+          "fraction_positive": 0.5108433734939759
+        },
+        "teacher_at_original_predictor": {
+          "mean": 0.04202232194229203,
+          "fraction_positive": 0.8024096385542169
+        },
+        "teacher_at_flat_predictor": {
+          "mean": 0.04721440403741547,
+          "fraction_positive": 0.7734939759036145
+        },
+        "interaction": {
+          "mean": -0.005192082095123432,
+          "fraction_positive": 0.41204819277108434
+        }
+      }
+    },
+    "29/position_margin": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.1326194859509185,
+          "near_minus_own": {
+            "mean": 0.005047750676966249,
+            "fraction_positive": 0.6144578313253012
+          },
+          "far_minus_own": {
+            "mean": 0.047930729322124214,
+            "fraction_positive": 0.7662650602409639
+          },
+          "far_minus_near": {
+            "mean": 0.04288297864515797,
+            "fraction_positive": 0.8120481927710843
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.10217112897382749,
+          "near_minus_own": {
+            "mean": 0.0059363862162955154,
+            "fraction_positive": 0.7036144578313253
+          },
+          "far_minus_own": {
+            "mean": 0.006660317871185663,
+            "fraction_positive": 0.7228915662650602
+          },
+          "far_minus_near": {
+            "mean": 0.0007239316548901478,
+            "fraction_positive": 0.5469879518072289
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.15875942074579671,
+          "near_minus_own": {
+            "mean": -0.007181647482374369,
+            "fraction_positive": 0.5132530120481927
+          },
+          "far_minus_own": {
+            "mean": 0.04158241534559141,
+            "fraction_positive": 0.7060240963855422
+          },
+          "far_minus_near": {
+            "mean": 0.048764062827965776,
+            "fraction_positive": 0.7831325301204819
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.04199747752535914,
+          "near_minus_own": {
+            "mean": 0.011140394636118489,
+            "fraction_positive": 0.9518072289156626
+          },
+          "far_minus_own": {
+            "mean": 0.012684750727531063,
+            "fraction_positive": 0.9421686746987952
+          },
+          "far_minus_near": {
+            "mean": 0.0015443560914125752,
+            "fraction_positive": 0.5397590361445783
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.00588108418280781,
+          "fraction_positive": 0.3927710843373494
+        },
+        "predictor_at_flat_teacher": {
+          "mean": -0.0008204244365224269,
+          "fraction_positive": 0.5084337349397591
+        },
+        "teacher_at_original_predictor": {
+          "mean": 0.04215904699026781,
+          "fraction_positive": 0.8072289156626506
+        },
+        "teacher_at_flat_predictor": {
+          "mean": 0.04721970673655321,
+          "fraction_positive": 0.7759036144578313
+        },
+        "interaction": {
+          "mean": -0.005060659746285383,
+          "fraction_positive": 0.41686746987951806
+        }
+      }
+    },
+    "29/random": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.5473602064305014,
+          "near_minus_own": {
+            "mean": -0.0018855154235341367,
+            "fraction_positive": 0.4819277108433735
+          },
+          "far_minus_own": {
+            "mean": -0.0007924630210977851,
+            "fraction_positive": 0.5156626506024097
+          },
+          "far_minus_near": {
+            "mean": 0.0010930524024363542,
+            "fraction_positive": 0.5108433734939759
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.54210227487507,
+          "near_minus_own": {
+            "mean": 0.0007482626067816504,
+            "fraction_positive": 0.5277108433734939
+          },
+          "far_minus_own": {
+            "mean": 0.00036133224563046764,
+            "fraction_positive": 0.4843373493975904
+          },
+          "far_minus_near": {
+            "mean": -0.00038693036115118547,
+            "fraction_positive": 0.472289156626506
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.5463141104666239,
+          "near_minus_own": {
+            "mean": 0.000882183077103539,
+            "fraction_positive": 0.5734939759036145
+          },
+          "far_minus_own": {
+            "mean": 0.002281146787200307,
+            "fraction_positive": 0.5566265060240964
+          },
+          "far_minus_near": {
+            "mean": 0.0013989637100967668,
+            "fraction_positive": 0.5253012048192771
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.5458499657346437,
+          "near_minus_own": {
+            "mean": 0.0007786040337679803,
+            "fraction_positive": 0.5493975903614458
+          },
+          "far_minus_own": {
+            "mean": 0.00046383958399910696,
+            "fraction_positive": 0.5156626506024097
+          },
+          "far_minus_near": {
+            "mean": -0.00031476444976887116,
+            "fraction_positive": 0.5108433734939759
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.00030591130766041247,
+          "fraction_positive": 0.5132530120481927
+        },
+        "predictor_at_flat_teacher": {
+          "mean": -7.21659113823142e-05,
+          "fraction_positive": 0.4771084337349398
+        },
+        "teacher_at_original_predictor": {
+          "mean": 0.00147998276358754,
+          "fraction_positive": 0.5204819277108433
+        },
+        "teacher_at_flat_predictor": {
+          "mean": 0.0017137281598656377,
+          "fraction_positive": 0.5253012048192771
+        },
+        "interaction": {
+          "mean": -0.00023374539627809835,
+          "fraction_positive": 0.4939759036144578
+        }
+      }
+    },
+    "31/prediction_only": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.12283578772480735,
+          "near_minus_own": {
+            "mean": 0.006921356735532301,
+            "fraction_positive": 0.6144578313253012
+          },
+          "far_minus_own": {
+            "mean": 0.04528088841627523,
+            "fraction_positive": 0.7349397590361446
+          },
+          "far_minus_near": {
+            "mean": 0.03835953168074292,
+            "fraction_positive": 0.7807228915662651
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.0689105967787155,
+          "near_minus_own": {
+            "mean": 0.011241375359327881,
+            "fraction_positive": 0.7903614457831325
+          },
+          "far_minus_own": {
+            "mean": 0.012075985216979739,
+            "fraction_positive": 0.7927710843373494
+          },
+          "far_minus_near": {
+            "mean": 0.0008346098576518547,
+            "fraction_positive": 0.5060240963855421
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.1173388075612103,
+          "near_minus_own": {
+            "mean": -0.002127267107840424,
+            "fraction_positive": 0.5783132530120482
+          },
+          "far_minus_own": {
+            "mean": 0.03983122166633817,
+            "fraction_positive": 0.7156626506024096
+          },
+          "far_minus_near": {
+            "mean": 0.04195848877417861,
+            "fraction_positive": 0.7975903614457831
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.02444871196282619,
+          "near_minus_own": {
+            "mean": 0.0155721475166573,
+            "fraction_positive": 0.9542168674698795
+          },
+          "far_minus_own": {
+            "mean": 0.016738881170201572,
+            "fraction_positive": 0.9590361445783132
+          },
+          "far_minus_near": {
+            "mean": 0.0011667336535442722,
+            "fraction_positive": 0.5180722891566265
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.0035989570934356805,
+          "fraction_positive": 0.37349397590361444
+        },
+        "predictor_at_flat_teacher": {
+          "mean": -0.00033212379589241754,
+          "fraction_positive": 0.5012048192771085
+        },
+        "teacher_at_original_predictor": {
+          "mean": 0.03752492182309106,
+          "fraction_positive": 0.8048192771084337
+        },
+        "teacher_at_flat_predictor": {
+          "mean": 0.04079175512063433,
+          "fraction_positive": 0.8024096385542169
+        },
+        "interaction": {
+          "mean": -0.0032668332975432637,
+          "fraction_positive": 0.35903614457831323
+        }
+      }
+    },
+    "31/position_margin": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.12209038071350452,
+          "near_minus_own": {
+            "mean": 0.007291557478224959,
+            "fraction_positive": 0.6216867469879518
+          },
+          "far_minus_own": {
+            "mean": 0.045689025430784624,
+            "fraction_positive": 0.744578313253012
+          },
+          "far_minus_near": {
+            "mean": 0.03839746795255966,
+            "fraction_positive": 0.7855421686746988
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.06908658043445565,
+          "near_minus_own": {
+            "mean": 0.011256724538150067,
+            "fraction_positive": 0.7975903614457831
+          },
+          "far_minus_own": {
+            "mean": 0.012078935702703535,
+            "fraction_positive": 0.7903614457831325
+          },
+          "far_minus_near": {
+            "mean": 0.0008222111645534677,
+            "fraction_positive": 0.4963855421686747
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.11820553279560712,
+          "near_minus_own": {
+            "mean": -0.0021832961899693397,
+            "fraction_positive": 0.5831325301204819
+          },
+          "far_minus_own": {
+            "mean": 0.03993371292204895,
+            "fraction_positive": 0.7180722891566265
+          },
+          "far_minus_near": {
+            "mean": 0.04211700911201828,
+            "fraction_positive": 0.7975903614457831
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.025109022244739397,
+          "near_minus_own": {
+            "mean": 0.015567497271372879,
+            "fraction_positive": 0.9518072289156626
+          },
+          "far_minus_own": {
+            "mean": 0.016764630510219147,
+            "fraction_positive": 0.9614457831325302
+          },
+          "far_minus_near": {
+            "mean": 0.0011971332388462682,
+            "fraction_positive": 0.5156626506024097
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.003719541159458618,
+          "fraction_positive": 0.3759036144578313
+        },
+        "predictor_at_flat_teacher": {
+          "mean": -0.0003749220742928005,
+          "fraction_positive": 0.5036144578313253
+        },
+        "teacher_at_original_predictor": {
+          "mean": 0.037575256788006196,
+          "fraction_positive": 0.8024096385542169
+        },
+        "teacher_at_flat_predictor": {
+          "mean": 0.040919875873172015,
+          "fraction_positive": 0.8
+        },
+        "interaction": {
+          "mean": -0.0033446190851658185,
+          "fraction_positive": 0.35180722891566263
+        }
+      }
+    },
+    "31/random": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.6070811508782229,
+          "near_minus_own": {
+            "mean": 0.00012762222621884038,
+            "fraction_positive": 0.491566265060241
+          },
+          "far_minus_own": {
+            "mean": -0.002582087653987915,
+            "fraction_positive": 0.42650602409638555
+          },
+          "far_minus_near": {
+            "mean": -0.00270970988020676,
+            "fraction_positive": 0.4072289156626506
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.5960205137290421,
+          "near_minus_own": {
+            "mean": -0.00023141385037020383,
+            "fraction_positive": 0.4674698795180723
+          },
+          "far_minus_own": {
+            "mean": -0.000990816064222387,
+            "fraction_positive": 0.43614457831325304
+          },
+          "far_minus_near": {
+            "mean": -0.0007594022138521829,
+            "fraction_positive": 0.44819277108433736
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.6010497086229297,
+          "near_minus_own": {
+            "mean": 0.00028095631846588334,
+            "fraction_positive": 0.4795180722891566
+          },
+          "far_minus_own": {
+            "mean": -0.0022657893067598704,
+            "fraction_positive": 0.44096385542168676
+          },
+          "far_minus_near": {
+            "mean": -0.0025467456252257544,
+            "fraction_positive": 0.4072289156626506
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.5925213097251091,
+          "near_minus_own": {
+            "mean": -0.0003409274383402465,
+            "fraction_positive": 0.46265060240963857
+          },
+          "far_minus_own": {
+            "mean": -0.0011890172857431558,
+            "fraction_positive": 0.43132530120481927
+          },
+          "far_minus_near": {
+            "mean": -0.0008480898474029064,
+            "fraction_positive": 0.4530120481927711
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.0001629642549810053,
+          "fraction_positive": 0.5421686746987951
+        },
+        "predictor_at_flat_teacher": {
+          "mean": 8.868763355072359e-05,
+          "fraction_positive": 0.5156626506024097
+        },
+        "teacher_at_original_predictor": {
+          "mean": -0.0019503076663545769,
+          "fraction_positive": 0.39518072289156625
+        },
+        "teacher_at_flat_predictor": {
+          "mean": -0.0016986557778228483,
+          "fraction_positive": 0.39036144578313253
+        },
+        "interaction": {
+          "mean": -0.0002516518885317289,
+          "fraction_positive": 0.4819277108433735
+        }
+      }
+    },
+    "37/prediction_only": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.14960124301550767,
+          "near_minus_own": {
+            "mean": 0.003646647212412883,
+            "fraction_positive": 0.5831325301204819
+          },
+          "far_minus_own": {
+            "mean": 0.04778213467343966,
+            "fraction_positive": 0.7349397590361446
+          },
+          "far_minus_near": {
+            "mean": 0.04413548746102678,
+            "fraction_positive": 0.7951807228915663
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.08524827498633926,
+          "near_minus_own": {
+            "mean": 0.009877673118199355,
+            "fraction_positive": 0.8192771084337349
+          },
+          "far_minus_own": {
+            "mean": 0.011954843006546643,
+            "fraction_positive": 0.8313253012048193
+          },
+          "far_minus_near": {
+            "mean": 0.0020771698883472888,
+            "fraction_positive": 0.5518072289156627
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.15919353442297496,
+          "near_minus_own": {
+            "mean": -0.004511045863913548,
+            "fraction_positive": 0.5373493975903615
+          },
+          "far_minus_own": {
+            "mean": 0.043297158614525565,
+            "fraction_positive": 0.7060240963855422
+          },
+          "far_minus_near": {
+            "mean": 0.04780820447843911,
+            "fraction_positive": 0.7975903614457831
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.054571637989954465,
+          "near_minus_own": {
+            "mean": 0.014641144526511244,
+            "fraction_positive": 0.9012048192771084
+          },
+          "far_minus_own": {
+            "mean": 0.015582032511320412,
+            "fraction_positive": 0.9301204819277108
+          },
+          "far_minus_near": {
+            "mean": 0.0009408879848091655,
+            "fraction_positive": 0.5421686746987951
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.0036727170174123266,
+          "fraction_positive": 0.3542168674698795
+        },
+        "predictor_at_flat_teacher": {
+          "mean": 0.001136281903538123,
+          "fraction_positive": 0.4987951807228916
+        },
+        "teacher_at_original_predictor": {
+          "mean": 0.04205831757267949,
+          "fraction_positive": 0.8
+        },
+        "teacher_at_flat_predictor": {
+          "mean": 0.04686731649362995,
+          "fraction_positive": 0.8048192771084337
+        },
+        "interaction": {
+          "mean": -0.00480899892095045,
+          "fraction_positive": 0.3349397590361446
+        }
+      }
+    },
+    "37/position_margin": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.15137793019859844,
+          "near_minus_own": {
+            "mean": 0.003547985739521016,
+            "fraction_positive": 0.5759036144578313
+          },
+          "far_minus_own": {
+            "mean": 0.04757313555251719,
+            "fraction_positive": 0.7325301204819277
+          },
+          "far_minus_near": {
+            "mean": 0.04402514981299616,
+            "fraction_positive": 0.7975903614457831
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.08750753314346699,
+          "near_minus_own": {
+            "mean": 0.009586080140550077,
+            "fraction_positive": 0.7927710843373494
+          },
+          "far_minus_own": {
+            "mean": 0.011690176795802955,
+            "fraction_positive": 0.8216867469879519
+          },
+          "far_minus_near": {
+            "mean": 0.0021040966552528764,
+            "fraction_positive": 0.5445783132530121
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.16152334321042053,
+          "near_minus_own": {
+            "mean": -0.00471244595618919,
+            "fraction_positive": 0.5325301204819277
+          },
+          "far_minus_own": {
+            "mean": 0.043116766725424104,
+            "fraction_positive": 0.7060240963855422
+          },
+          "far_minus_near": {
+            "mean": 0.047829212681613296,
+            "fraction_positive": 0.8
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.05625903796264625,
+          "near_minus_own": {
+            "mean": 0.014372498720956845,
+            "fraction_positive": 0.891566265060241
+          },
+          "far_minus_own": {
+            "mean": 0.015436084752749223,
+            "fraction_positive": 0.908433734939759
+          },
+          "far_minus_near": {
+            "mean": 0.001063586031792375,
+            "fraction_positive": 0.5542168674698795
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": -0.0038040628686171214,
+          "fraction_positive": 0.3493975903614458
+        },
+        "predictor_at_flat_teacher": {
+          "mean": 0.0010405106234605008,
+          "fraction_positive": 0.491566265060241
+        },
+        "teacher_at_original_predictor": {
+          "mean": 0.0419210531577433,
+          "fraction_positive": 0.8024096385542169
+        },
+        "teacher_at_flat_predictor": {
+          "mean": 0.04676562664982092,
+          "fraction_positive": 0.8072289156626506
+        },
+        "interaction": {
+          "mean": -0.004844573492077623,
+          "fraction_positive": 0.3325301204819277
+        }
+      }
+    },
+    "37/random": {
+      "cells": {
+        "original/original": {
+          "own_mean": 0.568818900466281,
+          "near_minus_own": {
+            "mean": -0.0006755211321282838,
+            "fraction_positive": 0.4867469879518072
+          },
+          "far_minus_own": {
+            "mean": -0.002886392638602853,
+            "fraction_positive": 0.42650602409638555
+          },
+          "far_minus_near": {
+            "mean": -0.0022108715064745625,
+            "fraction_positive": 0.39036144578313253
+          }
+        },
+        "original/mean_rgb": {
+          "own_mean": 0.5660090650283275,
+          "near_minus_own": {
+            "mean": 0.0005730780831060591,
+            "fraction_positive": 0.4843373493975904
+          },
+          "far_minus_own": {
+            "mean": 0.0009943236106065116,
+            "fraction_positive": 0.5301204819277109
+          },
+          "far_minus_near": {
+            "mean": 0.0004212455275004547,
+            "fraction_positive": 0.5012048192771085
+          }
+        },
+        "mean_rgb/original": {
+          "own_mean": 0.5715750853146425,
+          "near_minus_own": {
+            "mean": 0.0015112667753277081,
+            "fraction_positive": 0.5662650602409639
+          },
+          "far_minus_own": {
+            "mean": -0.002314496503143459,
+            "fraction_positive": 0.43614457831325304
+          },
+          "far_minus_near": {
+            "mean": -0.0038257632784711696,
+            "fraction_positive": 0.35180722891566263
+          }
+        },
+        "mean_rgb/mean_rgb": {
+          "own_mean": 0.5816529546261228,
+          "near_minus_own": {
+            "mean": 0.0005539435465315611,
+            "fraction_positive": 0.5132530120481927
+          },
+          "far_minus_own": {
+            "mean": 0.0009421456101294483,
+            "fraction_positive": 0.5204819277108433
+          },
+          "far_minus_near": {
+            "mean": 0.00038820206359788963,
+            "fraction_positive": 0.5108433734939759
+          }
+        }
+      },
+      "effects": {
+        "predictor_at_original_teacher": {
+          "mean": 0.001614891771996607,
+          "fraction_positive": 0.6819277108433734
+        },
+        "predictor_at_flat_teacher": {
+          "mean": 3.3043463902565025e-05,
+          "fraction_positive": 0.4650602409638554
+        },
+        "teacher_at_original_predictor": {
+          "mean": -0.002632117033975017,
+          "fraction_positive": 0.3927710843373494
+        },
+        "teacher_at_flat_predictor": {
+          "mean": -0.004213965342069059,
+          "fraction_positive": 0.3493975903614458
+        },
+        "interaction": {
+          "mean": 0.0015818483080940423,
+          "fraction_positive": 0.6650602409638554
+        }
+      }
+    }
+  },
+  "arm_far_minus_near": {
+    "prediction_only": {
+      "original/original": 0.04181233223922074,
+      "original/mean_rgb": 0.001277145126533213,
+      "mean_rgb/original": 0.046212387573559895,
+      "mean_rgb/mean_rgb": 0.001254562356333309
+    },
+    "position_margin": {
+      "original/original": 0.041768532136904596,
+      "original/mean_rgb": 0.0012167464915654974,
+      "mean_rgb/original": 0.04623676154053245,
+      "mean_rgb/mean_rgb": 0.0012683584540170729
+    },
+    "random": {
+      "original/original": -0.001275842994748323,
+      "original/mean_rgb": -0.0002416956825009712,
+      "mean_rgb/original": -0.0016578483978667191,
+      "mean_rgb/mean_rgb": -0.000258217411191296
+    }
+  },
+  "arm_effects": {
+    "prediction_only": {
+      "predictor_at_original_teacher": -0.004400055334339145,
+      "predictor_at_flat_teacher": 2.2582770199903795e-05,
+      "teacher_at_original_predictor": 0.040535187112687526,
+      "teacher_at_flat_predictor": 0.044957825217226584,
+      "interaction": -0.004422638104539049
+    },
+    "position_margin": {
+      "predictor_at_original_teacher": -0.00446822940362785,
+      "predictor_at_flat_teacher": -5.161196245157552e-05,
+      "teacher_at_original_predictor": 0.0405517856453391,
+      "teacher_at_flat_predictor": 0.04496840308651538,
+      "interaction": -0.004416617441176275
+    },
+    "random": {
+      "predictor_at_original_teacher": 0.00038200540311839645,
+      "predictor_at_flat_teacher": 1.6521728690324803e-05,
+      "teacher_at_original_predictor": -0.0010341473122473513,
+      "teacher_at_flat_predictor": -0.0013996309866754232,
+      "interaction": 0.00036548367442807166
+    }
+  }
+}

@@ -1,5 +1,21 @@
 # Development log
 
+## December 2, 2026
+
+- Crossed the original and mean-RGB views of the frozen predictor and teacher.
+  Each cell used the same 415 anchors, 2,075 pairs, four masks, and matched models.
+- Kept the donor gap near 0.046 Smooth L1 with flat predictor inputs and
+  original targets. Flat teacher targets lowered it to about 0.0013 with
+  either predictor input. Both training objectives behaved similarly.
+- Reproduced all 18 earlier same-view tensors exactly. Read 500 fitting
+  images and zero validation or test images. Replay matched the aggregate
+  without accessing images or running models. Synthetic tests checked the
+  crossed pair order, per-anchor effects, and reference mismatch handling.
+- Interview explanation. “When I removed image detail from the predictor
+  alone, the loss still distinguished the regional donor groups. The gap
+  shrank when I removed detail from the teacher. I would measure embedding
+  quality separately.” [Results and replay](experiments/MULTIBLOCK-CROSSED-2026-12-02.md)
+
 ## December 1, 2026
 
 - Declared five distinct regional near/far pairs within shared global RGB

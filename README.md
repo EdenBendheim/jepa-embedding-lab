@@ -2,6 +2,11 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 2 crossed color audit.** On 415 fitting anchors, the trained
+regional donor gap stayed near 0.046 Smooth L1 with flat mean-RGB predictions
+and original teacher targets. It shrank to about 0.0013 when the teacher also
+saw only mean RGB. [Results and replay](experiments/MULTIBLOCK-CROSSED-2026-12-02.md).
+
 **December 1 paired color audit** — On 415 fitting images with common
 whole-image RGB support, regional-far donors raised trained prediction
 error by about 0.042 Smooth L1 over regional-near donors. The gap was about

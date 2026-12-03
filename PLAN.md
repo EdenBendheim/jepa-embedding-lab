@@ -61,6 +61,7 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Compare frozen target matching against near, random and far donors in average RGB.
 - [x] Audit regional color donor balance and within-quadrant layout on the same fitting rows.
 - [x] Match regional donor pairs on common whole-image RGB support and score flat-color controls.
+- [x] Change predictor and teacher color inputs separately on the same donor pairs.
 
 ## Next session
 
@@ -164,6 +165,14 @@ when the images are reduced to mean RGB. A next fitting-only diagnostic
 could compare individual channel offsets more tightly or perturb the
 teacher and predictor inputs separately. Downstream benefit remains an
 independent evaluation question.
+
+The [December 2 crossed audit](experiments/MULTIBLOCK-CROSSED-2026-12-02.md)
+shows that original teacher targets sustain the regional donor gap even
+with a flat predictor input. Flattening teacher inputs shrinks the gap
+with either predictor view. Further changes to the training recipe should
+be judged by frozen encoder readouts against the regional RGB and
+same-initialization controls. Keep held-out rows reserved until a new
+comparison is declared.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position
