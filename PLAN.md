@@ -62,6 +62,7 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Audit regional color donor balance and within-quadrant layout on the same fitting rows.
 - [x] Match regional donor pairs on common whole-image RGB support and score flat-color controls.
 - [x] Change predictor and teacher color inputs separately on the same donor pairs.
+- [x] Measure color-only frozen quadrant readouts with original and same-view heads.
 
 ## Next session
 
@@ -173,6 +174,13 @@ with either predictor view. Further changes to the training recipe should
 be judged by frozen encoder readouts against the regional RGB and
 same-initialization controls. Keep held-out rows reserved until a new
 comparison is declared.
+
+The [December 6 color readout](experiments/MULTIBLOCK-READOUT-2026-12-06.md)
+uses the same 500 rows and five folds as November 25. Both trained arms
+lose readable class signal on color-only views. Refitting the head on
+each view recovers some accuracy. On whole-image mean RGB, the trained
+arms score near the matching random encoders. The frozen fitting-panel
+results leave downstream benefit and a position-margin advantage open.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

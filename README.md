@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 6 frozen color readout.** With same-view ridge heads, the trained
+encoders scored about 23% on quadrant mean inputs and 20% on whole-image
+mean RGB. Matching random encoders reached 20.13% on the whole-image mean.
+The original counts reproduce November 25. Independent accuracy remains open.
+[Results and replay](experiments/MULTIBLOCK-READOUT-2026-12-06.md).
+
 **December 2 crossed color audit.** On 415 fitting anchors, the trained
 regional donor gap stayed near 0.046 Smooth L1 with flat mean-RGB predictions
 and original teacher targets. It shrank to about 0.0013 when the teacher also

@@ -1,5 +1,24 @@
 # Development log
 
+## December 6, 2026
+
+- Extracted ordered quadrant readouts from the original, quadrant mean,
+  and whole-image mean views of the same fitting rows. Reconstructed the
+  original ridge heads and fitted separate heads to each altered view.
+- The whole-image mean refits scored 19.80% for prediction only, 19.73%
+  for position margin, and 20.13% for matching random encoders. The
+  quadrant mean refits scored 23.60%, 23.07%, and 22.67% respectively.
+  The regional RGB control reached 23.60% on quadrant means.
+- Reproduced the original November 25 fold digest and correct counts.
+  The first pass indexed 500 fitting images. Cache replay indexed zero
+  images and reopened zero checkpoints. Both passed without encoder
+  updates. The ridge heads refit from the feature cache on replay.
+- Validation and test images remain reserved. Interview explanation.
+  “I applied the original classifier to color-only features, then refit
+  it on those features to see what class signal the encoder still
+  exposed. A matched random encoder remained competitive.”
+  [Results and replay](experiments/MULTIBLOCK-READOUT-2026-12-06.md)
+
 ## December 2, 2026
 
 - Crossed the original and mean-RGB views of the frozen predictor and teacher.
