@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "views": [
+    "original",
+    "quadrant_mean",
+    "mean_rgb"
+  ],
+  "batch_size": 16,
+  "paired_protocol_sha256": "cf6386ce2c7a29ab9d22f05ab8ab2d6f8790435b5260bcee30298a71b2f3f6ca",
+  "experiment_files": {
+    "multiblock_color_readout.py": "6be6d9f1808196daf421a510d42e6d5ce8a6de74bea8f8ac8175fe513ffcec4c",
+    "multiblock_color_readout_scoring.py": "77e75c3522ea77e54da0f47b22fc9e1e9a9dc078208973c6be74a36e178923db",
+    "multiblock_spatial_scoring.py": "15f8c22ff39409b7d9a67b8c9b251c978ba329cb44087e3b6e1b18838417b4da",
+    "multiblock_audit_panel.py": "374f3a76a749d024bc9a1e41bc56864374ca57daa925f374b4877008638234e0",
+    "run_multiblock_readout_20261206.py": "1dadf78164a5d343a2227f3ada76d70c238b6c54a49bab6970a9e53a89ef5768"
+  }
+}
