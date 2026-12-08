@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "views": [
+    "original",
+    "quadrant_mean",
+    "mean_rgb"
+  ],
+  "rows": 500,
+  "projection_alpha": 0.01,
+  "classifier_alpha": 0.1,
+  "readout_identity": {
+    "protocol_sha256": "35a2df138a137fd85f3836c9d77720f2170c3fdf12d34292ca5af631866becc1",
+    "pilot_sha256": "b2f7c96ecc448c9edffcf1a6553246e2ff4d217ae54131e2e7aca3cca2f444cd",
+    "selection_sha256": "e0c4645e619917b1f001ea3382961906349995f8df8c9e0d3307569ef73e0e78",
+    "folds_sha256": "5f0358cc12cf0d3940c039d39891432b3e9f759cbaf98c99673d0f1e51a27e0b"
+  },
+  "labels_sha256": "fc8ed2131cb38884011c3d1a3b40fe1a76adef592eea5f96b760d21b10c7bc91",
+  "features_sha256": "bffe015995a51dd84317798cc7aca3ad1eeb44403709c6650095d219e2fc8a95",
+  "experiment_files": {
+    "run_multiblock_residual_20261207.py": "9f77460a7d6d0004ca4092703bcb24d457ffb3f55750b126a4120023a95cea08",
+    "multiblock_regional_residual.py": "c0027d4988579e2c345a2c489442c0bbd2db323a5601942066a30e37639391c1",
+    "multiblock_regional_residual_scoring.py": "93d12ff066ceb99ffbb542776f67a54403edcebc714d76b8ff6251335cd11728",
+    "multiblock-readout-results-20261206.json": "4d8aa75d32d5e30ac275a99b266d08bd76a1ede42bff3cc889122845790b0243",
+    "multiblock-readout-protocol-20261206.json": "35a2df138a137fd85f3836c9d77720f2170c3fdf12d34292ca5af631866becc1",
+    "MULTIBLOCK-RESIDUAL-2026-12-07-PROTOCOL.md": "f9fd5287f38938428644ff81f2d10f8d8272cd4ecd4498c49af696dfebc5f6f7"
+  }
+}
