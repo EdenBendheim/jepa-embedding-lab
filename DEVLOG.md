@@ -1,5 +1,22 @@
 # Development log
 
+## December 7, 2026
+
+- Fitted regional RGB projections inside the existing five classifier
+  folds. Compared linear RGB, quadratic RGB, encoder residuals, and
+  quadratic RGB with residuals across all three frozen views.
+- On original images, the combined prediction-only and position-margin
+  heads scored 24.73% and 24.87%. The combined random control reached
+  22.20%. Quadratic RGB alone scored 26.20%.
+- Checked the projection boundary, same-seed matching, and cache
+  substitution with synthetic fixtures. Reproduced the prior RGB counts
+  on all three views. The byte-identical report replayed without
+  opening dataset files or checkpoints or running encoder inference.
+- Interview explanation. “I asked whether a trained encoder added
+  anything to a strong color baseline. It beat matched random features
+  when I added the residuals, but the color-only classifier still won
+  on these fitting folds.” [Results and replay](experiments/MULTIBLOCK-RESIDUAL-2026-12-07.md)
+
 ## December 6, 2026
 
 - Extracted ordered quadrant readouts from the original, quadrant mean,

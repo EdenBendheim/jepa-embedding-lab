@@ -182,6 +182,15 @@ each view recovers some accuracy. On whole-image mean RGB, the trained
 arms score near the matching random encoders. The frozen fitting-panel
 results leave downstream benefit and a position-margin advantage open.
 
+The [December 7 regional RGB residual audit](experiments/MULTIBLOCK-RESIDUAL-2026-12-07.md)
+uses the December 6 frozen cache. On original images, adding the
+trained residuals beats adding the matched random residuals. The
+combined readouts trail quadratic RGB alone on average for each view.
+The quadrant-mean view also favors trained residuals despite retaining
+only color. Keep validation and test reserved for a declared comparison
+with a stronger fitting-panel result. Carry forward both regional RGB
+and matched random encoders.
+
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position
 runs, 2,223 updates each with matched non-position initialization and actual

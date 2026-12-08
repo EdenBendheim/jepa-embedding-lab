@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 7 regional RGB residual audit.** On the original fitting
+images, adding trained encoder residuals to quadratic RGB scored
+24.73–24.87%. The matching random encoders reached 22.20% and quadratic
+RGB alone reached 26.20%. The comparison replays from the frozen cache.
+[Results and replay](experiments/MULTIBLOCK-RESIDUAL-2026-12-07.md).
+
 **December 6 frozen color readout.** With same-view ridge heads, the trained
 encoders scored about 23% on quadrant mean inputs and 20% on whole-image
 mean RGB. Matching random encoders reached 20.13% on the whole-image mean.
