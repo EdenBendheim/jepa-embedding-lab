@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "views": [
+    "original",
+    "quadrant_mean",
+    "mean_rgb"
+  ],
+  "projection_alpha": 0.01,
+  "classifier_alpha": 0.1,
+  "experiment_files": {
+    "run_multiblock_kernel_20261209.py": "e53979f1d3a44e9869030008ee2e62d2ef01ae255f17328d2d235fe46443cb1c",
+    "multiblock_kernel_scoring.py": "81a5f89d8e332169923b93c48b1e10f667bc9987d02feb44c845619d75d18f40",
+    "multiblock-residual-protocol-20261207.json": "8e70e53d668af56768bad3bcdc946af22a3cf173b94455a2d4f3e5c31533c7a6",
+    "run_multiblock_residual_20261207.py": "9f77460a7d6d0004ca4092703bcb24d457ffb3f55750b126a4120023a95cea08",
+    "multiblock-readout-results-20261206.json": "4d8aa75d32d5e30ac275a99b266d08bd76a1ede42bff3cc889122845790b0243",
+    "multiblock-readout-protocol-20261206.json": "35a2df138a137fd85f3836c9d77720f2170c3fdf12d34292ca5af631866becc1",
+    "MULTIBLOCK-KERNEL-2026-12-09-PROTOCOL.md": "413afb9834dec46c25eb62b0999b800ec683bbd258f11af504d5c3782ecd6ca1"
+  }
+}
