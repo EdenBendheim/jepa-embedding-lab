@@ -1,5 +1,23 @@
 # Development log
 
+## December 9, 2026
+
+- Added a fold-fitted RBF kernel for regional RGB and an additive
+  residual kernel for each frozen encoder. The comparison uses the
+  previous 500 fitting rows, five folds, and three color views.
+- On original images, the two trained combined heads average 26.60%
+  and 26.80%, versus 26.33% for the matched random heads. Linear
+  regional RGB reaches 27.20%.
+- Synthetic tests cover fold isolation, zero kernels, matched controls,
+  and changed-fold rejection. The cache run reproduced the prior
+  linear RGB counts. Its report replayed byte for byte without dataset
+  access, checkpoint access, or encoder inference.
+- Interview explanation. “I used a nonlinear color control to check how
+  sensitive the trained model's advantage was to the readout. The
+  advantage over random shrank, and a linear color baseline still
+  led on the fitting images.”
+  [Results and replay](experiments/MULTIBLOCK-KERNEL-2026-12-09.md)
+
 ## December 7, 2026
 
 - Fitted regional RGB projections inside the existing five classifier

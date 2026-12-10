@@ -2,6 +2,11 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 9 nonlinear RGB control.** On original fitting images,
+the combined RGB and trained residual heads scored 26.60% and 26.80%.
+The combined random control reached 26.33%, and linear regional RGB
+reached 27.20%. [Results and replay](experiments/MULTIBLOCK-KERNEL-2026-12-09.md).
+
 **December 7 regional RGB residual audit.** On the original fitting
 images, adding trained encoder residuals to quadratic RGB scored
 24.73–24.87%. The matching random encoders reached 22.20% and quadratic

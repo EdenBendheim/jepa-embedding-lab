@@ -64,6 +64,8 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Change predictor and teacher color inputs separately on the same donor pairs.
 - [x] Measure color-only frozen quadrant readouts with original and same-view heads.
 
+- [x] Compare a nonlinear regional RGB kernel with matched trained and random residual heads.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -190,6 +192,13 @@ The quadrant-mean view also favors trained residuals despite retaining
 only color. Keep validation and test reserved for a declared comparison
 with a stronger fitting-panel result. Carry forward both regional RGB
 and matched random encoders.
+
+The [December 9 regional RGB kernel comparison](experiments/MULTIBLOCK-KERNEL-2026-12-09.md)
+keeps the frozen views and fitting folds fixed. The trained advantage
+over random shrinks below half a percentage point on original images,
+and linear regional RGB still has the highest accuracy there. The
+embedding projection and class head both changed. Carry forward the
+linear RGB control and keep validation and test data reserved.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position
