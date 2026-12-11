@@ -1,5 +1,23 @@
 # Development log
 
+## December 10, 2026
+
+- Crossed two RGB projections with two classifiers on the same
+  frozen features, five folds, and three views. Checked each trained
+  result against its matching random encoder and the same RGB head.
+- On original fitting images, changing the head reduced the matched
+  gap by 2.40 to 3.20 points. Changing the projection while holding
+  the head fixed increased the gap by 0.20 to 0.93 points.
+- The original combinations reproduced both prior reports down to
+  per-class paired counts. Synthetic tests cover both original
+  combinations, useful residual signal, and matched-effect arithmetic.
+  The frozen-cache report replayed byte for byte.
+- Interview explanation. “I changed two things at once and the model's
+  advantage shrank. I ran all four combinations on the same folds.
+  The classifier accounted for the drop across both color projections.
+  The experiment still measures fitting images.”
+  [Results and replay](experiments/MULTIBLOCK-CROSSED-READOUT-2026-12-10.md)
+
 ## December 9, 2026
 
 - Added a fold-fitted RBF kernel for regional RGB and an additive

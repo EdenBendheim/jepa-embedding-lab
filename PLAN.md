@@ -66,6 +66,8 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Compare a nonlinear regional RGB kernel with matched trained and random residual heads.
 
+- [x] Separate RGB projection and class head effects with a crossed frozen readout.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -199,6 +201,13 @@ over random shrinks below half a percentage point on original images,
 and linear regional RGB still has the highest accuracy there. The
 embedding projection and class head both changed. Carry forward the
 linear RGB control and keep validation and test data reserved.
+
+The [December 10 crossed readout](experiments/MULTIBLOCK-CROSSED-READOUT-2026-12-10.md)
+reproduces both earlier configurations and separates their changes.
+On original fitting images, switching the head shrinks the matched
+trained advantage at either projection. Switching the projection at
+either head increases the gap. Keep strong RGB and same-seed random
+controls in future comparisons. Held-out performance remains open.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

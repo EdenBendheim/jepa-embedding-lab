@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 10 crossed readout.** On original fitting images, changing
+the classifier reduced the trained advantage over random by 2.40 to
+3.20 points under either color projection. Changing the projection
+while keeping the classifier fixed increased that gap.
+[Results and replay](experiments/MULTIBLOCK-CROSSED-READOUT-2026-12-10.md).
+
 **December 9 nonlinear RGB control.** On original fitting images,
 the combined RGB and trained residual heads scored 26.60% and 26.80%.
 The combined random control reached 26.33%, and linear regional RGB
