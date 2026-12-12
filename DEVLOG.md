@@ -1,5 +1,23 @@
 # Development log
 
+## December 11, 2026
+
+- Added regional edge statistics and a within-quadrant patch shuffle.
+  The original readouts reproduce December 6. The shuffle preserves
+  regional RGB and patch interiors.
+- RGB plus edges reached 32.40% on the original fitting folds.
+  Adding trained embeddings averaged 32.13% and adding matched random
+  embeddings averaged 31.00%. The RGB-plus-edges head scored 25.60%
+  on the shuffle before refitting and 30.00% afterward.
+- Replayed 210 heads with dataset reads, checkpoint reads, inference,
+  and fitting disabled. The feature cache and report checksums matched.
+  The 500 fitting images cannot establish held-out performance.
+- Interview explanation. “I added a simple color-and-edge baseline
+  to see whether the embeddings captured more than low-level cues.
+  The simple head won on these folds, and I can replay the comparison
+  from saved heads without loading the encoders.”
+  [Results and replay](experiments/MULTIBLOCK-EDGES-2026-12-11.md)
+
 ## December 10, 2026
 
 - Crossed two RGB projections with two classifiers on the same

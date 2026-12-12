@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 11 regional edges.** RGB plus edges scored 32.40% on the
+original fitting images, compared with 27.20% for RGB alone. Adding
+trained embeddings averaged 32.13%. Replay verifies 210 saved heads
+without fitting or reopening the images.
+[Results and replay](experiments/MULTIBLOCK-EDGES-2026-12-11.md).
+
 **December 10 crossed readout.** On original fitting images, changing
 the classifier reduced the trained advantage over random by 2.40 to
 3.20 points under either color projection. Changing the projection

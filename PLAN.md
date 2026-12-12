@@ -68,6 +68,9 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Separate RGB projection and class head effects with a crossed frozen readout.
 
+- [x] Compare frozen features with color and edge controls on a regional shuffle.
+- [x] Replay the full edge comparison from saved folds without image access or refitting.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -208,6 +211,13 @@ On original fitting images, switching the head shrinks the matched
 trained advantage at either projection. Switching the projection at
 either head increases the gap. Keep strong RGB and same-seed random
 controls in future comparisons. Held-out performance remains open.
+
+The [December 11 edge comparison](experiments/MULTIBLOCK-EDGES-2026-12-11.md)
+finds that RGB plus edges improves on RGB alone on the original
+fitting folds. The two trained additions beat their matched random
+additions, and the simplest RGB-plus-edges head still leads on average.
+Carry this control into future frozen-readout studies and keep
+the official test set reserved.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position
