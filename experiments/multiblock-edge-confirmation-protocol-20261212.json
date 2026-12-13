@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "batch_size": 16,
+  "alpha": 0.1,
+  "validation_per_class": 20,
+  "reservation_seed": 20261212,
+  "edge_features_sha256": "5b69ea8b677afe51c6602f0bec045c6bbaa7681d13552b02d3327509f03b93fb",
+  "ledger_sha256": "e43743bc83f7f60714aae5814c8734cb2d65432d675f1f462201428687c1ec58",
+  "experiment_files": {
+    "prepare_multiblock_edge_confirmation_20261212.py": "edca7f740f4851f0f5e227a841c0a68694d9e37d3df01a1a757f375246719ffe",
+    "multiblock_edge_confirmation_features.py": "94473420ada923a34b859c79979e8446d306b12d1e50249aa8b711d7ee829be4",
+    "multiblock_edge_confirmation_heads.py": "3dbfac1bf8aa0ec626e475c7bf85e389b50f733a8559ec443625c1a74e02b9b6",
+    "multiblock_edge_confirmation_scoring.py": "e4ab49d939aa61913fcafa59e2c2d8c9da814814f54cef8cd25baf253a918f49",
+    "multiblock_edge_confirmation_gate.py": "a1400f8ae15e23e05e0874abe70745c95973f681d778517658e625591d55f32c",
+    "multiblock_frozen.py": "d0a787987bef237d245048cf7cc94732a31735699493e13e348650b465517ead",
+    "multiblock-edges-protocol-20261211.json": "699900d3e9c9cf551338fdbcf8c94f429257cb147e00b3c05be9a01c86281e92",
+    "run_multiblock_edges_20261211.py": "991e36c54000211a3990cfa5e482e4713e03da5cfdae2bee165b0a394cafaa31",
+    "MULTIBLOCK-EDGE-CONFIRMATION-2026-12-12-PROTOCOL.md": "ae3976939a33c644c0444dcdf2b4a2d6877d9011addd11b3719207c01b66dd31"
+  }
+}
