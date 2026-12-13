@@ -16,6 +16,7 @@
     "multiblock-edges-protocol-20261211.json": "699900d3e9c9cf551338fdbcf8c94f429257cb147e00b3c05be9a01c86281e92",
     "run_multiblock_edges_20261211.py": "991e36c54000211a3990cfa5e482e4713e03da5cfdae2bee165b0a394cafaa31",
     "MULTIBLOCK-EDGE-CONFIRMATION-2026-12-12-PROTOCOL.md": "ae3976939a33c644c0444dcdf2b4a2d6877d9011addd11b3719207c01b66dd31",
-    "evaluate_multiblock_edge_confirmation_20261212.py": "de65b4a442d6bfcd374802871e35c3317eb91e470cd3867701fc3be7f8e4ecdb"
+    "evaluate_multiblock_edge_confirmation_20261212.py": "de65b4a442d6bfcd374802871e35c3317eb91e470cd3867701fc3be7f8e4ecdb",
+    "replay_multiblock_edge_confirmation_20261212.py": "de0454f49b5352c5daa16d1d92a5467c97ae66ed3d768c4c9e61e24925f91717"
   }
 }
