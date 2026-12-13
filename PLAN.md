@@ -71,6 +71,8 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Compare frozen features with color and edge controls on a regional shuffle.
 - [x] Replay the full edge comparison from saved folds without image access or refitting.
 
+- [x] Verify the RGB-plus-edge gain with frozen heads on a new balanced validation reservation.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -118,8 +120,8 @@ updates and joint again at 960. On 300 fresh rows, the longer arm averages
 27.11% versus 25.22% separate and 27.33% RGB statistics. Equal-update joint
 averages 25.00%. The longer run uses 3–4% more loop time and 10–20% more
 trainer wall time. The same frozen heads and scores replay.
-For future reservations, use `runs/multiblock-budget-20261118/observed-exposure.json`.
-It retains 3,546 observed rows and 1,454 unused. Preserve earlier source
+The November 18 bundle at `runs/multiblock-budget-20261118/observed-exposure.json`
+retains 3,546 observed rows and 1,454 unused at that stage. Preserve earlier source
 files. Keep the result frozen and the official test reserved. The
 [November 19 fitting-panel audit](experiments/MULTIBLOCK-AUDIT-2026-11-19.md)
 finds RGB reconstruction R² of .782 for joint at 960 updates. RGB plus its
@@ -218,6 +220,16 @@ fitting folds. The two trained additions beat their matched random
 additions, and the simplest RGB-plus-edges head still leads on average.
 Carry this control into future frozen-readout studies and keep
 the official test set reserved.
+
+The [December 12 validation comparison](experiments/MULTIBLOCK-EDGE-CONFIRMATION-2026-12-12.md)
+reproduces the edge advantage on 200 newly reserved rows. RGB plus
+edges scores 42.50%, versus 36.50% for regional RGB. No trained
+addition improves on RGB plus edges. Use the latest local bundle at
+`runs/multiblock-edge-confirmation-20261212/observed-exposure.json`
+for future reservations. It records 3,746 observed rows and 1,254
+remaining relative to the declared history. Preserve all pinned
+predecessors and keep the official test split reserved. Treat the
+December 12 validation results as frozen.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

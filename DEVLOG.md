@@ -1,5 +1,22 @@
 # Development log
 
+## December 12, 2026
+
+- Locked 21 ridge heads fitted on 500 original fitting rows and
+  registered 200 new balanced validation rows before indexing them.
+  The previous exposure bundle and its pinned sources verified.
+- RGB plus edges scored 42.50%, versus 36.50% for RGB. The paired
+  primary comparison recovered 30 errors and regressed on 18 examples.
+  No trained embedding addition improved the RGB-plus-edge head.
+- A guarded run indexed exactly the reserved validation rows. Replay
+  verified all heads and paired counts with data access, fitting,
+  and encoder inference disabled. The exposure bundle leaves 1,254
+  validation rows available. The official test split remains reserved.
+- Interview explanation. “I froze the classifier on the fitting set
+  before opening validation. Adding edges corrected 12 net errors
+  in 200 images. The trained embeddings didn't improve that baseline.”
+  [Validation results and replay](experiments/MULTIBLOCK-EDGE-CONFIRMATION-2026-12-12.md)
+
 ## December 11, 2026
 
 - Added regional edge statistics and a within-quadrant patch shuffle.
