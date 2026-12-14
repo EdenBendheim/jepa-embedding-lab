@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "batch_size": 16,
+  "seeds": [
+    3002,
+    3003,
+    3004
+  ],
+  "alpha": 0.1,
+  "edge_features_sha256": "5b69ea8b677afe51c6602f0bec045c6bbaa7681d13552b02d3327509f03b93fb",
+  "edge_report_sha256": "e2bd8da75cf204ca4c8c59eb9aeaba05ab80dcb43f445aa7d2fd8ef705b9c7a7",
+  "experiment_files": {
+    "run_multiblock_patch_edges_20261213.py": "7ea4582c68cded007ee11950d8f5d1398d3a4eeff3c27180295e130fb75762d9",
+    "multiblock_patch_edges.py": "c5e4c888a543b0c529f45b6476040c0913ee1c32d33730f8c343ba1c1a5c0f1d",
+    "multiblock_patch_edge_panel.py": "1e04fe09ce5c1d3cb43b45504511715b03f0d4a3e6faa75c61d12ce732f67198",
+    "multiblock_patch_edge_scoring.py": "d95bd360aedafb5a1204e82c240838ba078ff85c2a0fc857fe1cffd17cd08e20",
+    "multiblock_patch_edge_effects.py": "689cf1d3f1933c2ccbbc7b82be191f5ca099b2588a67f4ac16484d22c700b6aa",
+    "multiblock_edge_heads.py": "0713aed45f515d8df4cbc7477bc59e732240bee91823704a0888930e2b2aef85",
+    "multiblock-edges-protocol-20261211.json": "699900d3e9c9cf551338fdbcf8c94f429257cb147e00b3c05be9a01c86281e92",
+    "run_multiblock_edges_20261211.py": "991e36c54000211a3990cfa5e482e4713e03da5cfdae2bee165b0a394cafaa31",
+    "MULTIBLOCK-PATCH-EDGES-2026-12-13-PROTOCOL.md": "dd6531ec42da18635e84ae274be045a022c72d297872c426203ef315d2b9384b"
+  }
+}
