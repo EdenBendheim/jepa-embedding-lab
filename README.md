@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 13 patch edge comparison.** RGB plus within-patch edges
+scored 30.00% on the fitting folds and kept every prediction across
+three shuffles. RGB plus boundary-crossing edges fell from 31.00% to
+12.40–13.80% with the original classifier. Replay verifies 100 saved
+heads. [Results and replay](experiments/MULTIBLOCK-PATCH-EDGES-2026-12-13.md).
+
 **December 12 reserved validation.** RGB plus edges scored 42.50%
 versus 36.50% for RGB on 200 reserved validation images. The trained
 embedding additions averaged 40.83% and 41.17%. All 21 heads replay

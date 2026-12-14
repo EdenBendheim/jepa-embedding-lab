@@ -73,6 +73,8 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Verify the RGB-plus-edge gain with frozen heads on a new balanced validation reservation.
 
+- [x] Split edges within and across patches and test transfer on multiple fixed shuffles.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -230,6 +232,14 @@ for future reservations. It records 3,746 observed rows and 1,254
 remaining relative to the declared history. Preserve all pinned
 predecessors and keep the official test split reserved. Treat the
 December 12 validation results as frozen.
+
+The [December 13 patch edge comparison](experiments/MULTIBLOCK-PATCH-EDGES-2026-12-13.md)
+shows that the within-patch edge control preserves every prediction
+when the patches move, while the boundary-crossing control loses
+accuracy under the original head. The pooled control still scores
+highest on original fitting images. Carry both controls into tests
+of frozen feature dependence on layout. The most recent validation
+bundle remains the December 12 bundle.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

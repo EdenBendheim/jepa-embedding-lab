@@ -1,5 +1,23 @@
 # Development log
 
+## December 13, 2026
+
+- Split edge statistics within and across 4×4 patches. Preserved
+  regional RGB and within-patch features across three fixed
+  within-quadrant shuffles on the same 500 fitting rows.
+- RGB plus within-patch edges scored 30.00% before and after
+  shuffling. The original RGB-plus-boundary head fell from 31.00%
+  to 12.40–13.80%, then reached 25.80–26.80% with shuffled-view refits.
+  RGB plus pooled edges led the original fitting comparison at 32.40%.
+- Reproduced the December 11 paired scores at seed 3002. The guarded
+  replay verified 100 heads with dataset reads, encoder calls, and
+  fitting disabled. The December 12 validation bundle stayed frozen.
+- Interview explanation. “I separated edges inside the patches from
+  edges that cross their boundaries. When I moved the patches, the
+  inside-edge predictions stayed identical. The boundary-edge
+  classifier lost much of its accuracy with the original head.”
+  [Results and replay](experiments/MULTIBLOCK-PATCH-EDGES-2026-12-13.md)
+
 ## December 12, 2026
 
 - Locked 21 ridge heads fitted on 500 original fitting rows and
