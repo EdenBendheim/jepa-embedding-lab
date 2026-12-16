@@ -1,5 +1,21 @@
 # Development log
 
+## December 15, 2026
+
+- Extended the December 13 comparison to three matched encoder seeds on
+  the same 500 fitting images and patch permutations. Verified the
+  edge features for the two newly encoded views against the retained
+  December 13 tensors.
+- RGB plus within-patch edges reached 30.00%. Adding the prediction-only
+  or position-margin encoders raised original fitting-fold accuracy to
+  31.20% and 31.27%. The original heads scored 30.93–31.40% after
+  shuffling across the two trained arms. Pooled edges still led on
+  original views at 32.40%.
+- Replayed 40 existing control heads and 180 new ridge heads with
+  dataset access, checkpoint loading, inference and fitting disabled.
+  The December 12 validation exposure record retained its checksum.
+  [Results and replay](experiments/MULTIBLOCK-PATCH-TRANSFER-2026-12-15.md)
+
 ## December 13, 2026
 
 - Split edge statistics within and across 4×4 patches. Preserved

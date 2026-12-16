@@ -75,6 +75,8 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Split edges within and across patches and test transfer on multiple fixed shuffles.
 
+- [x] Compare matched frozen encoder additions to RGB and within-patch edges across the same shuffles.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -240,6 +242,15 @@ accuracy under the original head. The pooled control still scores
 highest on original fitting images. Carry both controls into tests
 of frozen feature dependence on layout. The most recent validation
 bundle remains the December 12 bundle.
+
+The [December 15 frozen encoder transfer comparison](experiments/MULTIBLOCK-PATCH-TRANSFER-2026-12-15.md)
+adds the three matched encoder arms to invariant RGB and within-patch
+edges. The trained additions average about 31.2% on the original
+fitting folds and about 31% under the original-head shuffle. Pooled
+edges alone still lead the original images. The measured additions
+leave open whether finer within-patch statistics account for their
+gains. Keep both low-level controls for follow-up and reserve held-out
+examples for a declared experiment.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

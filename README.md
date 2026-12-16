@@ -2,6 +2,13 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 15 frozen encoder transfer.** Adding either trained encoder
+to RGB and within-patch edges reached about 31.2% on the fitting folds,
+compared with 30.00% for those low-level features alone. Both additions
+scored about 31% after shuffling with the original heads. RGB plus pooled
+edges led on original images at 32.40%.
+[Results and replay](experiments/MULTIBLOCK-PATCH-TRANSFER-2026-12-15.md)
+
 **December 13 patch edge comparison.** RGB plus within-patch edges
 scored 30.00% on the fitting folds and kept every prediction across
 three shuffles. RGB plus boundary-crossing edges fell from 31.00% to
