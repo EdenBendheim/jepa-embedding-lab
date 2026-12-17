@@ -2,6 +2,13 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 16 patch distribution controls.** Adding patch color and
+texture distributions raised the within-patch baseline from 30.00%
+to 31.40% on fitting folds, with identical predictions across three
+shuffles. The trained encoder additions averaged 29.60–29.67% on
+original images with that stronger baseline.
+[Results and replay](experiments/MULTIBLOCK-PATCH-DISTRIBUTIONS-2026-12-16.md)
+
 **December 15 frozen encoder transfer.** Adding either trained encoder
 to RGB and within-patch edges reached about 31.2% on the fitting folds,
 compared with 30.00% for those low-level features alone. Both additions

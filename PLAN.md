@@ -77,6 +77,8 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Compare matched frozen encoder additions to RGB and within-patch edges across the same shuffles.
 
+- [x] Add and ablate invariant patch color and texture distributions, then measure matched encoder gains over the combined control.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -251,6 +253,13 @@ edges alone still lead the original images. The measured additions
 leave open whether finer within-patch statistics account for their
 gains. Keep both low-level controls for follow-up and reserve held-out
 examples for a declared experiment.
+
+The [December 16 patch distributions comparison](experiments/MULTIBLOCK-PATCH-DISTRIBUTIONS-2026-12-16.md)
+raises the within-patch control to 31.40% using simple distributions
+over intact patches. Adding either trained encoder reduces accuracy
+under the fixed ridge recipe. Keep the combined and pooled-edge
+controls in subsequent fitting studies. Independent accuracy and the
+source of the remaining trained-versus-random difference remain open.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

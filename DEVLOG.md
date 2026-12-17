@@ -1,5 +1,19 @@
 # Development log
 
+## December 16, 2026
+
+- Added regional distributions for patch color and edge strength.
+  Verified the new feature tensors were identical across all three
+  shuffles of the same 500 fitting rows.
+- The combined distributions recovered 29 errors and regressed on
+  22 original images, for 31.40% versus 30.00% on the within-patch
+  baseline. The trained encoder additions averaged 29.60% and
+  29.67%. The pooled-edge head led at 32.40% on the original images.
+- Guarded replay verified 40 existing edge heads, 15 new low-level
+  heads and 45 encoder-addition heads with image access, encoder calls
+  and fitting disabled. The December 12 exposure record retained its
+  checksum. [Results and replay](experiments/MULTIBLOCK-PATCH-DISTRIBUTIONS-2026-12-16.md)
+
 ## December 15, 2026
 
 - Extended the December 13 comparison to three matched encoder seeds on
