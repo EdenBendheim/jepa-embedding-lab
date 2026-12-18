@@ -79,6 +79,8 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Add and ablate invariant patch color and texture distributions, then measure matched encoder gains over the combined control.
 
+- [x] Hold the low-level ridge penalty fixed while varying the encoder penalty on cached fitting folds.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -260,6 +262,13 @@ over intact patches. Adding either trained encoder reduces accuracy
 under the fixed ridge recipe. Keep the combined and pooled-edge
 controls in subsequent fitting studies. Independent accuracy and the
 source of the remaining trained-versus-random difference remain open.
+
+The [December 18 encoder regularization comparison](experiments/MULTIBLOCK-GROUP-RIDGE-2026-12-18.md)
+reproduces the equal-penalty result and finds that stronger encoder
+penalties narrow the loss relative to the low-level control. At 64×,
+the trained and matched random additions all average about 30.8% or
+less, compared with 31.40% for the control. Keep validation reserved
+for a declared comparison with a stronger fitting-panel result.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

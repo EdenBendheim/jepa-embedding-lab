@@ -2,6 +2,11 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 18 encoder regularization.** A 64× penalty on encoder
+coefficients raised trained additions to 30.73–30.80% on fitting
+folds. The low-level color and texture baseline scored 31.40%.
+[Results and reproduction](experiments/MULTIBLOCK-GROUP-RIDGE-2026-12-18.md)
+
 **December 16 patch distribution controls.** Adding patch color and
 texture distributions raised the within-patch baseline from 30.00%
 to 31.40% on fitting folds, with identical predictions across three

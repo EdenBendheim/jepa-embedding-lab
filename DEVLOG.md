@@ -1,5 +1,18 @@
 # Development log
 
+## December 18, 2026
+
+- Added a separate ridge penalty for the standardized encoder
+  coefficients. Synthetic checks compare both solver shapes with the
+  penalized normal equations and confirm exact equal-penalty behavior.
+- Refit four declared penalties on the existing 500 fitting images.
+  The equal-penalty setting reproduced the original and shuffled
+  results from December 16. At 64×, trained additions scored
+  30.73–30.80%, versus 31.40% for the low-level control.
+- A second run reproduced the full report from local frozen caches
+  with unavailable dataset and checkpoint paths. Held-out performance
+  remains open. [Results and reproduction](experiments/MULTIBLOCK-GROUP-RIDGE-2026-12-18.md)
+
 ## December 16, 2026
 
 - Added regional distributions for patch color and edge strength.
