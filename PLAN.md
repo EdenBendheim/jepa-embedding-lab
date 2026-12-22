@@ -81,6 +81,9 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Hold the low-level ridge penalty fixed while varying the encoder penalty on cached fitting folds.
 
+- [x] Isolate the saved joint head's low-level contribution and compare encoder-only corrections to frozen low-level scores.
+- [x] Show masked predictor inputs, exact checkpoint resume, and a fixed-teacher comparison in synthetic demonstrations.
+
 ## Next session
 
 The October 30 run continued into October 31 with the objective-specific
@@ -269,6 +272,13 @@ penalties narrow the loss relative to the low-level control. At 64×,
 the trained and matched random additions all average about 30.8% or
 less, compared with 31.40% for the control. Keep validation reserved
 for a declared comparison with a stronger fitting-panel result.
+
+The [December 21 correction comparison](experiments/MULTIBLOCK-SCORE-CORRECTION-2026-12-21.md)
+shows that the saved joint head uses encoder information while its
+low-level component scores below the separately fitted control.
+Freezing the low-level head and learning a separate correction still
+scores below that control on the fitting folds. Keep the original
+control and the validation boundary in further experiments.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

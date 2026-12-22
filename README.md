@@ -2,6 +2,13 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 21 frozen classifier corrections.** Encoder corrections
+reached 30.67–30.73% on fitting folds with the stronger penalty.
+The low-level head scored 31.40%. A new browser walkthrough shows
+how hidden and visible patch changes reach the predictor and teacher.
+[Fitting-fold results](experiments/MULTIBLOCK-SCORE-CORRECTION-2026-12-21.md) ·
+[Synthetic walkthrough](#see-what-the-predictor-and-teacher-receive)
+
 **December 18 encoder regularization.** A 64× penalty on encoder
 coefficients raised trained additions to 30.73–30.80% on fitting
 folds. The low-level color and texture baseline scored 31.40%.

@@ -1,5 +1,25 @@
 # Development log
 
+## December 21, 2026
+
+- Replayed 45 saved joint classifiers with their encoder coefficients
+  masked. The trained arms fell to about 26% on the original fitting
+  folds. The frozen low-level classifier scored 31.40%.
+- Fitted 90 encoder corrections to the frozen classifier's residuals.
+  With the stronger penalty, trained corrections reached 30.67–30.73%
+  and matched random features reached 30.87%. Reproduction verified
+  the coefficient fingerprints and paired counts without image or
+  encoder checkpoint access. Held-out performance remains open.
+- Added an interactive synthetic mask walkthrough. Playwright verified
+  keyboard controls and the 390-pixel layout. The hidden-patch change
+  moved the teacher output by 1.171 and left the predictor at zero
+  change for seed 29.
+- The six-step synthetic resume demo matched every saved field and
+  the loss history. On eight separately generated examples the
+  12-step predictor reduced Smooth L1 against the same teacher from
+  0.5044 to 0.2972.
+  [Results and reproduction](experiments/MULTIBLOCK-SCORE-CORRECTION-2026-12-21.md)
+
 ## December 18, 2026
 
 - Added a separate ridge penalty for the standardized encoder

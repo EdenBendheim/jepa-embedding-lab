@@ -67,7 +67,7 @@ def render_page(report):
     seed = escape(str(report['seed']))
     return f'''<!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What can the JEPA predictor see?</title><style>{STYLE}</style>
+<title>What can the JEPA predictor see?</title><link rel="icon" href="data:,"><style>{STYLE}</style>
 <main><h1>What can the JEPA predictor see?</h1>
 <p>Change the synthetic input and compare the predictor and teacher outputs against the original.</p>
 <fieldset><legend>Patch intervention</legend>{''.join(choices)}{''.join(panels)}</fieldset>
