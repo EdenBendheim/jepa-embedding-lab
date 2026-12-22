@@ -390,7 +390,7 @@ python3 -m unittest discover -s tests -p test_foundation.py -v
 With the training extra installed, run a generated 4×4 patch example.
 
 ```sh
-PYTHONPATH=src .venv/bin/python -m jepa_lab.masked_prediction_demo --seed 29
+PYTHONPATH=src .venv/bin/python -m experiments.masked_prediction_demo --seed 29
 ```
 
 The mask and the report show how changing hidden target patches affects
@@ -401,7 +401,7 @@ model to show which inputs reach each path.
 Export the same measurements as a self-contained browser walkthrough.
 
 ```sh
-PYTHONPATH=src .venv/bin/python -m jepa_lab.masked_prediction_page runs/mask-walkthrough.html
+PYTHONPATH=src .venv/bin/python -m experiments.masked_prediction_page runs/mask-walkthrough.html
 ```
 
 Open the generated file and switch between the original image, the hidden
@@ -428,7 +428,7 @@ Checkpoints and run metrics are ignored by Git. No weights or private research i
 ### Verify exact resume in a disposable run
 
 ```sh
-PYTHONPATH=src .venv/bin/python -m jepa_lab.resume_demo --steps 6 --split-at 3
+PYTHONPATH=src .venv/bin/python -m experiments.resume_demo --steps 6 --split-at 3
 ```
 
 The command compares training history and every checkpoint field, including
@@ -438,7 +438,7 @@ temporary checkpoints and reports exact equality for the current CPU runtime.
 ### Compare training against a fixed target
 
 ```sh
-PYTHONPATH=src .venv/bin/python -m jepa_lab.frozen_teacher_demo --steps 12
+PYTHONPATH=src .venv/bin/python -m experiments.frozen_teacher_demo --steps 12
 ```
 
 The initial and trained predictors score against the same initial teacher

@@ -24,7 +24,7 @@ jobs:
       - run: python -m jepa_lab.train --steps 3 --checkpoint /tmp/jepa-smoke.pt
       - name: Synthetic walkthroughs
         run: |
-          python -m jepa_lab.masked_prediction_demo --seed 29
-          python -m jepa_lab.masked_prediction_page /tmp/jepa-mask-walkthrough.html
-          python -m jepa_lab.resume_demo --steps 4 --split-at 1
-          python -m jepa_lab.frozen_teacher_demo --steps 3
+          python -m experiments.masked_prediction_demo --seed 29
+          python -m experiments.masked_prediction_page /tmp/jepa-mask-walkthrough.html
+          python -m experiments.resume_demo --steps 4 --split-at 1
+          python -m experiments.frozen_teacher_demo --steps 3

@@ -5,9 +5,9 @@ import json
 
 import torch
 
-from .masking import block_mask
-from .model import JEPA, ModelConfig
-from .train import synthetic_batch
+from jepa_lab.masking import block_mask
+from jepa_lab.model import JEPA, ModelConfig
+from jepa_lab.train import synthetic_batch
 
 
 @torch.inference_mode()

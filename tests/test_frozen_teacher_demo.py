@@ -3,7 +3,7 @@ import unittest
 
 import torch
 
-from jepa_lab.frozen_teacher_demo import demonstrate_learning
+from experiments.frozen_teacher_demo import demonstrate_learning
 
 
 class FrozenTeacherDemoTests(unittest.TestCase):

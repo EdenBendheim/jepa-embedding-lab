@@ -14,6 +14,10 @@
   keyboard controls and the 390-pixel layout. The hidden-patch change
   moved the teacher output by 1.171 and left the predictor at zero
   change for seed 29.
+- Moved the walkthrough commands to `experiments` after a full-suite
+  check exposed the package-wide source pins used by historical runs.
+  The commands work from the repository root and the original package
+  files retain their previous fingerprints.
 - The six-step synthetic resume demo matched every saved field and
   the loss history. On eight separately generated examples the
   12-step predictor reduced Smooth L1 against the same teacher from

@@ -7,8 +7,8 @@ from tempfile import TemporaryDirectory
 
 import torch
 
-from .model import ModelConfig
-from .train import train_smoke
+from jepa_lab.model import ModelConfig
+from jepa_lab.train import train_smoke
 
 
 def identical_state(left, right):

@@ -2,7 +2,7 @@ import unittest
 
 import torch
 
-from jepa_lab.resume_demo import demonstrate_resume, identical_state
+from experiments.resume_demo import demonstrate_resume, identical_state
 
 
 class ResumeDemoTests(unittest.TestCase):

@@ -8,9 +8,9 @@ from tempfile import TemporaryDirectory
 import torch
 from torch.nn.functional import smooth_l1_loss
 
-from .masking import block_mask
-from .model import JEPA, ModelConfig
-from .train import synthetic_batch, train_smoke
+from jepa_lab.masking import block_mask
+from jepa_lab.model import JEPA, ModelConfig
+from jepa_lab.train import synthetic_batch, train_smoke
 
 
 def demonstrate_learning(seed=29, *, steps=12):

@@ -2,7 +2,7 @@ import unittest
 
 import torch
 
-from jepa_lab.masked_prediction_demo import demonstrate
+from experiments.masked_prediction_demo import demonstrate
 
 
 class MaskedPredictionDemoTests(unittest.TestCase):
