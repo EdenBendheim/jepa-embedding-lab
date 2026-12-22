@@ -8,6 +8,7 @@ from types import SimpleNamespace
 import torch
 from torch.nn.functional import linear
 
+from experiments.immutable_report import publish_report
 from experiments.multiblock_color_readout_scoring import ARMS
 from experiments.multiblock_edge_comparison import encoder_sources
 from experiments.multiblock_edge_heads import EdgeFoldHeads
@@ -99,9 +100,17 @@ def audit(args):
 def main():
     cli = distribution_parser()
     cli.description = __doc__
+    cli.add_argument('--output', type=Path)
+    cli.add_argument('--verify', action='store_true')
+    args = cli.parse_args()
+    if args.verify and args.output is None:
+        cli.error('--verify requires an output to compare')
     torch.set_num_threads(1)
     try:
-        print(json.dumps(audit(cli.parse_args()), indent=2))
+        report = audit(args)
+        if args.output:
+            publish_report(args.output, report, verify=args.verify)
+        print(json.dumps(report, indent=2))
     except (KeyError, OSError, RuntimeError, TypeError, ValueError) as exc:
         cli.error(str(exc))
 
