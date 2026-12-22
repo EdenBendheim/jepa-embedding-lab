@@ -418,6 +418,17 @@ The command compares training history and every checkpoint field, including
 model state, optimizer state, and both random number generators. It uses
 temporary checkpoints and reports exact equality for the current CPU runtime.
 
+### Compare training against a fixed target
+
+```sh
+PYTHONPATH=src .venv/bin/python -m jepa_lab.frozen_teacher_demo --steps 12
+```
+
+The initial and trained predictors score against the same initial teacher
+on eight generated examples with separate data and mask seeds. The command
+also reports the score against the final teacher and how much the teacher
+changed. This measures the synthetic prediction task on the current CPU.
+
 ## Prepare the first public dataset
 
 Download the **binary version** from the [official CIFAR-10 page](https://www.cs.toronto.edu/~kriz/cifar.html). Its published archive MD5 is `c32a1d4ab5d03f1284b67883e8d87530`; verify the download and unpack it beneath ignored `data/`. Images are not redistributed in this repository. The loader requires the six official `.bin` files, validates record sizes/labels, and hashes their contents. No network request occurs inside the loader.
