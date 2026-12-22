@@ -378,6 +378,19 @@ python3 -m unittest discover -s tests -p test_foundation.py -v
 
 `C` marks visible context, `T` marks prediction targets, and `.` marks unused patches. The command also prints indices and patch dimensions for inspection. All demo intensities are generated locally.
 
+## See what the predictor and teacher receive
+
+With the training extra installed, run a generated 4×4 patch example.
+
+```sh
+PYTHONPATH=src .venv/bin/python -m jepa_lab.masked_prediction_demo --seed 29
+```
+
+The mask and the report show how changing hidden target patches affects
+the full-image teacher while preserving the predictor output. Changing one
+visible patch also changes the predictor output. The example uses an untrained
+model to show which inputs reach each path.
+
 ## Run the model and synthetic training check
 
 The training extra pins PyTorch 2.8.0; the lightweight mask demo remains dependency-free. On Linux, install the CPU PyTorch wheel from its official index first if CPU-only training is intended.
