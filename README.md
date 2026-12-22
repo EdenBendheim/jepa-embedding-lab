@@ -391,6 +391,16 @@ the full-image teacher while preserving the predictor output. Changing one
 visible patch also changes the predictor output. The example uses an untrained
 model to show which inputs reach each path.
 
+Export the same measurements as a self-contained browser walkthrough.
+
+```sh
+PYTHONPATH=src .venv/bin/python -m jepa_lab.masked_prediction_page runs/mask-walkthrough.html
+```
+
+Open the generated file and switch between the original image, the hidden
+target change, and the visible patch change. The page shows the measured
+output changes and marks the edited patches.
+
 ## Run the model and synthetic training check
 
 The training extra pins PyTorch 2.8.0; the lightweight mask demo remains dependency-free. On Linux, install the CPU PyTorch wheel from its official index first if CPU-only training is intended.
