@@ -408,6 +408,16 @@ The default model uses an 8x8 patch grid, four values per patch, width 32, two e
 
 Checkpoints and run metrics are ignored by Git. No weights or private research inputs are committed. Small synthetic loss changes and nonzero embedding variance are execution diagnostics, not evidence of downstream accuracy or immunity to collapse. The public dataset/protocol below is selected; quality claims still require downstream evaluation.
 
+### Verify exact resume in a disposable run
+
+```sh
+PYTHONPATH=src .venv/bin/python -m jepa_lab.resume_demo --steps 6 --split-at 3
+```
+
+The command compares training history and every checkpoint field, including
+model state, optimizer state, and both random number generators. It uses
+temporary checkpoints and reports exact equality for the current CPU runtime.
+
 ## Prepare the first public dataset
 
 Download the **binary version** from the [official CIFAR-10 page](https://www.cs.toronto.edu/~kriz/cifar.html). Its published archive MD5 is `c32a1d4ab5d03f1284b67883e8d87530`; verify the download and unpack it beneath ignored `data/`. Images are not redistributed in this repository. The loader requires the six official `.bin` files, validates record sizes/labels, and hashes their contents. No network request occurs inside the loader.
