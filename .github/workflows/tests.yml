@@ -28,3 +28,7 @@ jobs:
           python -m experiments.masked_prediction_page /tmp/jepa-mask-walkthrough.html
           python -m experiments.resume_demo --steps 4 --split-at 1
           python -m experiments.frozen_teacher_demo --steps 3
+      - name: Matched synthetic context controls
+        run: |
+          python -m experiments.run_synthetic_context_controls_20261222 --output /tmp/jepa-context-controls.json
+          python -m experiments.run_synthetic_context_controls_20261222 --output /tmp/jepa-context-controls.json --verify

@@ -83,6 +83,7 @@ Started September 29, 2026; model implementation completed its first working syn
 
 - [x] Isolate the saved joint head's low-level contribution and compare encoder-only corrections to frozen low-level scores.
 - [x] Show masked predictor inputs, exact checkpoint resume, and a fixed-teacher comparison in synthetic demonstrations.
+- [x] Compare synthetic gains against position-only and affine controls, and measure sensitivity to swapping visible context under fixed masks.
 
 ## Next session
 
@@ -279,6 +280,13 @@ low-level component scores below the separately fitted control.
 Freezing the low-level head and learning a separate correction still
 scores below that control on the fitting folds. Keep the original
 control and the validation boundary in further experiments.
+
+The [December 22 synthetic comparison](experiments/SYNTHETIC-CONTEXT-CONTROLS-2026-12-22.md)
+shows that the short training run reduces frozen-teacher loss and
+benefits from matching visible context. The calibrated position-only
+and affine controls still have lower loss. Future improvement can
+measure gains against these controls before returning to CIFAR-10
+evaluation.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position

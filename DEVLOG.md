@@ -1,5 +1,19 @@
 # Development log
 
+## December 22, 2026
+
+- Added a position-only Smooth L1 baseline fitted on a separate
+  calibration panel, a visible-context donor swap, and an affine
+  reconstruction baseline for the generated spatial patterns.
+- At three seeds on 32 shared scoring images, training lowered
+  frozen-teacher loss from 0.5265 to 0.3495. Swapped context raised
+  trained loss to 0.3806. The position-only and affine controls scored
+  0.3177 and 0.0014.
+- The fixed-seed report reproduced byte for byte. The December 12
+  validation replay verified 21 heads with zero fits or encoder calls.
+  Generalization beyond the generated panel remains open.
+  [Results and reproduction](experiments/SYNTHETIC-CONTEXT-CONTROLS-2026-12-22.md)
+
 ## December 21, 2026
 
 - Replayed 45 saved joint classifiers with their encoder coefficients

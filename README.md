@@ -2,6 +2,11 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 22 synthetic context controls.** Training lowered frozen
+teacher loss from 0.5265 to 0.3495 on 32 generated images. Swapping
+visible context raised trained loss to 0.3806. The position-only
+control scored 0.3177. [Results and reproduction](experiments/SYNTHETIC-CONTEXT-CONTROLS-2026-12-22.md)
+
 **December 21 frozen classifier corrections.** Encoder corrections
 reached 30.67–30.73% on fitting folds with the stronger penalty.
 The low-level head scored 31.40%. A new browser walkthrough shows
