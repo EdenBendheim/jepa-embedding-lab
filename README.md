@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 28 visible layout.** After 96 synthetic training steps,
+donor images raised frozen-teacher loss by 0.1286. Rotating the same
+visible patches raised it by 0.000024. A calibrated brightness-only
+readout scored lower than the trained predictor.
+[Results and reproduction](experiments/SYNTHETIC-LAYOUT-2026-12-28.md)
+
 **December 22 synthetic context controls.** Training lowered frozen
 teacher loss from 0.5265 to 0.3495 on 32 generated images. Swapping
 visible context raised trained loss to 0.3806. The position-only

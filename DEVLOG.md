@@ -1,5 +1,20 @@
 # Development log
 
+## December 28, 2026
+
+- Added same-image visible patch rotations and a scalar brightness
+  control. Fixed 48 generated scoring images and 128 calibration images.
+  Used one resumed trajectory through 12, 48, and 96 steps per model
+  seed and scored all checkpoints against the initial teacher.
+- At step 96, matching and rotated losses were 0.266907 and 0.266931.
+  Donor context loss was 0.395552. Brightness and target position scored
+  0.229309. The rotation gap changed sign at one seed.
+- The full synthetic report reproduced byte for byte. Verified all
+  21 saved December 12 validation classifiers with zero refits or
+  encoder calls. The layout effect is specific to these generated
+  patterns and this intervention. CIFAR-10 evaluation remains reserved.
+  [Protocol, results, and replay](experiments/SYNTHETIC-LAYOUT-2026-12-28.md)
+
 ## December 22, 2026
 
 - Added a position-only Smooth L1 baseline fitted on a separate

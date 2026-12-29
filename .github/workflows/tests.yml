@@ -32,3 +32,7 @@ jobs:
         run: |
           python -m experiments.run_synthetic_context_controls_20261222 --output /tmp/jepa-context-controls.json
           python -m experiments.run_synthetic_context_controls_20261222 --output /tmp/jepa-context-controls.json --verify
+      - name: Frozen teacher layout trajectory
+        run: |
+          python -m experiments.run_synthetic_layout_20261228 --output /tmp/jepa-layout.json
+          python -m experiments.run_synthetic_layout_20261228 --output /tmp/jepa-layout.json --verify

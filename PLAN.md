@@ -84,6 +84,7 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Isolate the saved joint head's low-level contribution and compare encoder-only corrections to frozen low-level scores.
 - [x] Show masked predictor inputs, exact checkpoint resume, and a fixed-teacher comparison in synthetic demonstrations.
 - [x] Compare synthetic gains against position-only and affine controls, and measure sensitivity to swapping visible context under fixed masks.
+- [x] Track matching, rotated and donor context over one resumable synthetic trajectory and compare a brightness-only readout on fresh generated scoring images.
 
 ## Next session
 
@@ -287,6 +288,13 @@ benefits from matching visible context. The calibrated position-only
 and affine controls still have lower loss. Future improvement can
 measure gains against these controls before returning to CIFAR-10
 evaluation.
+
+The [December 28 synthetic layout comparison](experiments/SYNTHETIC-LAYOUT-2026-12-28.md)
+shows a growing donor gap across the training trajectory and a near-zero
+within-image rotation gap. The scalar brightness control still leads
+the trained predictor. A follow-up can predeclare a generator where
+spatial layout predicts the target even when visible brightness is
+matched. Keep CIFAR-10 validation and test reserved.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position
