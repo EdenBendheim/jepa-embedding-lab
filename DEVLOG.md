@@ -1,5 +1,22 @@
 # Development log
 
+## December 30, 2026
+
+- Locked a generated stripe task with identical visible patch vectors
+  and fixed mask coordinates across each pair. Train and score use
+  different seeds. Unit tests verify exact regeneration and paired
+  brightness equality.
+- After 96 updates, changing the layout increased mean loss from
+  0.27750 to 0.28024. The brightness-plus-position baseline scored
+  0.26714. The shared-prediction minimum was 0.24889. The frozen
+  initial teacher distinguished both members of all 48 pairs at
+  every seed.
+- The new report and both earlier synthetic comparisons reproduced
+  byte for byte. The prior CIFAR-10 frozen replay verified 21
+  classifiers. Current results measure one fixed synthetic mask.
+  Real-image quality and transfer to other masks remain open.
+  [Protocol, results, and reproduction](experiments/PAIRED-LAYOUT-2026-12-30.md)
+
 ## December 28, 2026
 
 - Added same-image visible patch rotations and a scalar brightness

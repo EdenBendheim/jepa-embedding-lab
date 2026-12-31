@@ -2,6 +2,12 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**December 30 matched patch layouts.** On generated stripe pairs with
+identical visible patch values, exchanging the layout raised trained
+frozen-teacher loss by 0.00274. A brightness-plus-position readout
+still scored lower than the model.
+[Results and reproduction](experiments/PAIRED-LAYOUT-2026-12-30.md)
+
 **December 28 visible layout.** After 96 synthetic training steps,
 donor images raised frozen-teacher loss by 0.1286. Rotating the same
 visible patches raised it by 0.000024. A calibrated brightness-only

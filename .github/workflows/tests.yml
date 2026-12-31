@@ -36,3 +36,7 @@ jobs:
         run: |
           python -m experiments.run_synthetic_layout_20261228 --output /tmp/jepa-layout.json
           python -m experiments.run_synthetic_layout_20261228 --output /tmp/jepa-layout.json --verify
+      - name: Synthetic layout with identical visible patch values
+        run: |
+          python -m experiments.run_paired_layout_20261230 --output /tmp/jepa-paired-layout.json
+          python -m experiments.run_paired_layout_20261230 --output /tmp/jepa-paired-layout.json --verify
