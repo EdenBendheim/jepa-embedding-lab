@@ -2,6 +2,11 @@
 
 A small, reproducible representation-learning experiment: predict target embeddings from visible context, then test whether custom embeddings help a downstream task.
 
+**January 1 frozen row readouts.** On a checkerboard mask held out of
+calibration, a visible-row correction reduced frozen JEPA loss from
+0.29419 to 0.06765. The corrected brightness baseline scored 0.04916.
+[Results and reproduction](experiments/ROW-READOUT-2027-01-01.md)
+
 **December 30 matched patch layouts.** On generated stripe pairs with
 identical visible patch values, exchanging the layout raised trained
 frozen-teacher loss by 0.00274. A brightness-plus-position readout

@@ -40,3 +40,7 @@ jobs:
         run: |
           python -m experiments.run_paired_layout_20261230 --output /tmp/jepa-paired-layout.json
           python -m experiments.run_paired_layout_20261230 --output /tmp/jepa-paired-layout.json --verify
+      - name: Frozen row readout on an unseen mask
+        run: |
+          python -m experiments.run_row_readout_20270101 --output /tmp/jepa-row-readout.json
+          python -m experiments.run_row_readout_20270101 --output /tmp/jepa-row-readout.json --verify

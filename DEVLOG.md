@@ -1,5 +1,20 @@
 # Development log
 
+## January 1, 2027
+
+- Fitted visible-row slopes to paired residuals from frozen JEPA and
+  brightness baselines. Calibration used complementary half masks.
+  Scoring used fresh generated pairs with a half mask and a checkerboard
+  mask excluded from calibration.
+- On the checkerboard, the correction reduced frozen JEPA loss from
+  0.29419 to 0.06765 and improved all 48 pairs at each seed. The
+  corrected brightness baseline reached 0.04916. The row continuation
+  prior is specific to the generated task. Real-image transfer remains open.
+- The new aggregate report reproduced byte for byte. Prior synthetic
+  reports replayed, and the December 12 CIFAR-10 replay verified 21
+  classifiers with zero refits or encoder calls.
+  [Protocol, results, and reproduction](experiments/ROW-READOUT-2027-01-01.md)
+
 ## December 30, 2026
 
 - Locked a generated stripe task with identical visible patch vectors

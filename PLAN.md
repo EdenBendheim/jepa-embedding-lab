@@ -86,6 +86,7 @@ Started September 29, 2026; model implementation completed its first working syn
 - [x] Compare synthetic gains against position-only and affine controls, and measure sensitivity to swapping visible context under fixed masks.
 - [x] Track matching, rotated and donor context over one resumable synthetic trajectory and compare a brightness-only readout on fresh generated scoring images.
 - [x] Test a synthetic continuation rule with exactly matched visible patch vectors and compare against a shared-prediction loss bound.
+- [x] Test a calibrated row correction on the frozen predictor and a brightness control, with a checkerboard mask held out of fitting.
 
 ## Next session
 
@@ -297,9 +298,12 @@ the trained predictor. The [December 30 paired-layout comparison](experiments/PA
 gives the predictor different targets for the same visible patch multiset.
 After 96 updates the aligned loss is 0.27750 versus 0.28024 after a
 layout swap. Brightness and target position still score lower at
-0.26714. To test stronger spatial learning, compare a declared
-positional intervention on fresh generated pairs before spending
-reserved CIFAR-10 validation or test rows.
+0.26714. The [January 1 row-readout comparison](experiments/ROW-READOUT-2027-01-01.md)
+tests a task-specific coordinate prior on fresh pairs. The calibrated
+row correction transfers to a checkerboard mask, and the equivalent
+brightness correction scores lower still. Learned spatial transfer
+across continuation rules remains open. Keep CIFAR-10 validation and
+test rows reserved.
 
 The [October 18 position comparison](experiments/POSITION-2026-10-18.md) is
 complete: three new fixed-position runs and three historical learned-position
